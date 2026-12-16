@@ -7,7 +7,7 @@ metadata:
   name: argo-events-0-controller-manager
   namespace: "default"
   labels:
-    helm.sh/chart: argo-events-2.4.28
+    helm.sh/chart: argo-events-2.4.30
     app.kubernetes.io/name: argo-events-controller-manager
     app.kubernetes.io/instance: argo-events-0
     app.kubernetes.io/component: controller-manager
@@ -23,7 +23,7 @@ metadata:
   name: argo-events-0-events-webhook
   namespace: "default"
   labels:
-    helm.sh/chart: argo-events-2.4.28
+    helm.sh/chart: argo-events-2.4.30
     app.kubernetes.io/name: argo-events-events-webhook
     app.kubernetes.io/instance: argo-events-0
     app.kubernetes.io/component: events-webhook
@@ -38,7 +38,7 @@ metadata:
   name: argo-events-0-controller-manager
   namespace: "default"
   labels:
-    helm.sh/chart: argo-events-2.4.28
+    helm.sh/chart: argo-events-2.4.30
     app.kubernetes.io/name: argo-events-controller-manager
     app.kubernetes.io/instance: argo-events-0
     app.kubernetes.io/managed-by: Helm
@@ -261,7 +261,7 @@ kind: ClusterRole
 metadata:
   name: argo-events-0-controller-manager
   labels:
-    helm.sh/chart: argo-events-2.4.28
+    helm.sh/chart: argo-events-2.4.30
     app.kubernetes.io/name: argo-events-controller-manager
     app.kubernetes.io/instance: argo-events-0
     app.kubernetes.io/component: controller-manager
@@ -356,7 +356,7 @@ kind: ClusterRoleBinding
 metadata:
   name: argo-events-0-controller-manager
   labels:
-    helm.sh/chart: argo-events-2.4.28
+    helm.sh/chart: argo-events-2.4.30
     app.kubernetes.io/name: argo-events-controller-manager
     app.kubernetes.io/instance: argo-events-0
     app.kubernetes.io/component: controller-manager
@@ -379,13 +379,13 @@ metadata:
   name: argo-events-0-controller-manager
   namespace: "default"
   labels:
-    helm.sh/chart: argo-events-2.4.28
+    helm.sh/chart: argo-events-2.4.30
     app.kubernetes.io/name: argo-events-controller-manager
     app.kubernetes.io/instance: argo-events-0
     app.kubernetes.io/component: controller-manager
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: argo-events
-    app.kubernetes.io/version: "v1.9.11"
+    app.kubernetes.io/version: "v1.9.13"
 spec:
   selector:
     matchLabels:
@@ -398,26 +398,26 @@ spec:
   template:
     metadata:
       annotations:
-        checksum/config: 7af44cf711f3843f764d472f3ed89e4e9c520026977aa7752b08cf9a28ef6a98
+        checksum/config: 982158a59f933db3b204427f213538d5e2f74da93fed005d4cb3465fb5088c61
       labels:
-        helm.sh/chart: argo-events-2.4.28
+        helm.sh/chart: argo-events-2.4.30
         app.kubernetes.io/name: argo-events-controller-manager
         app.kubernetes.io/instance: argo-events-0
         app.kubernetes.io/component: controller-manager
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/part-of: argo-events
-        app.kubernetes.io/version: "v1.9.11"
+        app.kubernetes.io/version: "v1.9.13"
     spec:
       containers:
       - name: controller-manager
-        image: quay.io/argoproj/argo-events:v1.9.11
+        image: quay.io/argoproj/argo-events:v1.9.13
         imagePullPolicy: IfNotPresent
         args:
         - controller
         - --leader-election=false
         env:
         - name: ARGO_EVENTS_IMAGE
-          value: quay.io/argoproj/argo-events:v1.9.11
+          value: quay.io/argoproj/argo-events:v1.9.13
         - name: NAMESPACE
           valueFrom:
             fieldRef:

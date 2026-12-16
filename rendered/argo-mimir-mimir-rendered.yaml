@@ -5,11 +5,11 @@ kind: PodDisruptionBudget
 metadata:
   name: mimir-alertmanager
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: alertmanager
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   namespace: "default"
 spec:
@@ -26,11 +26,11 @@ kind: PodDisruptionBudget
 metadata:
   name: mimir-compactor
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: compactor
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   namespace: "default"
 spec:
@@ -48,11 +48,11 @@ kind: PodDisruptionBudget
 metadata:
   name: mimir-distributor
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: distributor
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   namespace: "default"
 spec:
@@ -70,11 +70,11 @@ kind: PodDisruptionBudget
 metadata:
   name: mimir-gateway
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: gateway
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   namespace: "default"
 spec:
@@ -91,11 +91,11 @@ kind: PodDisruptionBudget
 metadata:
   name: mimir-ingester
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: ingester
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   namespace: "default"
 spec:
@@ -113,11 +113,11 @@ kind: PodDisruptionBudget
 metadata:
   name: mimir-kafka
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: kafka
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   namespace: "default"
 spec:
@@ -135,11 +135,11 @@ kind: PodDisruptionBudget
 metadata:
   name: mimir-overrides-exporter
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: overrides-exporter
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   namespace: "default"
 spec:
@@ -156,11 +156,11 @@ kind: PodDisruptionBudget
 metadata:
   name: mimir-querier
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: querier
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   namespace: "default"
 spec:
@@ -178,11 +178,11 @@ kind: PodDisruptionBudget
 metadata:
   name: mimir-query-frontend
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: query-frontend
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   namespace: "default"
 spec:
@@ -200,11 +200,11 @@ kind: PodDisruptionBudget
 metadata:
   name: mimir-query-scheduler
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: query-scheduler
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   namespace: "default"
 spec:
@@ -221,11 +221,11 @@ kind: PodDisruptionBudget
 metadata:
   name: mimir-ruler
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: ruler
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   namespace: "default"
 spec:
@@ -242,11 +242,11 @@ kind: PodDisruptionBudget
 metadata:
   name: mimir-store-gateway
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: store-gateway
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   namespace: "default"
 spec:
@@ -264,10 +264,10 @@ kind: ServiceAccount
 metadata:
   name: mimir
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -280,12 +280,12 @@ kind: ConfigMap
 metadata:
   name: mimir-alertmanager-fallback-config
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: alertmanager
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {} 
@@ -304,11 +304,11 @@ kind: ConfigMap
 metadata:
   name: mimir-gateway-nginx
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: gateway-nginx
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   namespace: "default"
 data:
@@ -451,10 +451,10 @@ kind: ConfigMap
 metadata:
   name: mimir-config
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   namespace: "default"
 data:
@@ -578,10 +578,10 @@ kind: ConfigMap
 metadata:
   name: mimir-runtime
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   namespace: "default"
 data:
@@ -596,12 +596,12 @@ kind: Service
 metadata:
   name: mimir-alertmanager-headless
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: alertmanager
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     prometheus.io/service-monitor: "false"
   annotations:
@@ -634,12 +634,12 @@ kind: Service
 metadata:
   name: mimir-alertmanager
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: alertmanager
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -669,12 +669,12 @@ kind: Service
 metadata:
   name: mimir-compactor
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: compactor
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -703,12 +703,12 @@ kind: Service
 metadata:
   name: mimir-distributor-headless
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: distributor
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     prometheus.io/service-monitor: "false"
   annotations:
@@ -738,12 +738,12 @@ kind: Service
 metadata:
   name: mimir-distributor
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: distributor
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -772,11 +772,11 @@ kind: Service
 metadata:
   name: mimir-gateway
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: gateway
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -804,11 +804,11 @@ kind: Service
 metadata:
   name: mimir-gossip-ring
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: gossip-ring
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   namespace: "default"
   annotations:
@@ -835,12 +835,12 @@ kind: Service
 metadata:
   name: mimir-ingester-headless
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: ingester
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     prometheus.io/service-monitor: "false"
   annotations:
@@ -870,12 +870,12 @@ kind: Service
 metadata:
   name: mimir-ingester-zone-a
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: ingester
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     name: "ingester-zone-a"
     rollout-group: ingester
@@ -910,12 +910,12 @@ kind: Service
 metadata:
   name: mimir-ingester-zone-b
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: ingester
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     name: "ingester-zone-b"
     rollout-group: ingester
@@ -950,12 +950,12 @@ kind: Service
 metadata:
   name: mimir-ingester-zone-c
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: ingester
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     name: "ingester-zone-c"
     rollout-group: ingester
@@ -990,11 +990,11 @@ kind: Service
 metadata:
   name: mimir-kafka-headless
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: kafka
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     prometheus.io/service-monitor: "false"
   annotations:
@@ -1029,11 +1029,11 @@ kind: Service
 metadata:
   name: mimir-kafka
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: kafka
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -1057,11 +1057,11 @@ kind: Service
 metadata:
   name: mimir-overrides-exporter
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: overrides-exporter
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -1089,12 +1089,12 @@ kind: Service
 metadata:
   name: mimir-querier
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: querier
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -1123,11 +1123,11 @@ kind: Service
 metadata:
   name: mimir-query-frontend
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: query-frontend
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -1157,11 +1157,11 @@ metadata:
   name: mimir-query-scheduler-headless
   namespace: "default"
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: query-scheduler
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     prometheus.io/service-monitor: "false"
   annotations:
@@ -1192,11 +1192,11 @@ metadata:
   name: mimir-query-scheduler
   namespace: "default"
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: query-scheduler
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -1224,12 +1224,12 @@ kind: Service
 metadata:
   name: mimir-ruler
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: ruler
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -1253,12 +1253,12 @@ kind: Service
 metadata:
   name: mimir-store-gateway-headless
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: store-gateway
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     prometheus.io/service-monitor: "false"
   annotations:
@@ -1288,12 +1288,12 @@ kind: Service
 metadata:
   name: mimir-store-gateway-zone-a
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: store-gateway
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     name: "store-gateway-zone-a"
     rollout-group: store-gateway
@@ -1328,12 +1328,12 @@ kind: Service
 metadata:
   name: mimir-store-gateway-zone-b
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: store-gateway
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     name: "store-gateway-zone-b"
     rollout-group: store-gateway
@@ -1368,12 +1368,12 @@ kind: Service
 metadata:
   name: mimir-store-gateway-zone-c
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: store-gateway
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     name: "store-gateway-zone-c"
     rollout-group: store-gateway
@@ -1408,12 +1408,12 @@ kind: Deployment
 metadata:
   name: mimir-distributor
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: distributor
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -1434,15 +1434,15 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: mimir-distributed-6.2.2
+        helm.sh/chart: mimir-distributed-6.2.3
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: "3.2.3"
+        app.kubernetes.io/version: "3.2.7"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: distributor
         app.kubernetes.io/part-of: memberlist
       annotations:
-        checksum/config: 25456ed668dd3929ffe6ec8bac98e19fe9787a6eb97ce485b9b260b1e0fa8c0b
+        checksum/config: e6e465edd4d283eedd7518b33920218bd1a685cc9f8efd3c4260b51299074344
       namespace: "default"
     spec:
       serviceAccountName: mimir
@@ -1455,7 +1455,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: distributor
-          image: docker.io/grafana/mimir:3.2.3
+          image: docker.io/grafana/mimir:3.2.7
           imagePullPolicy: IfNotPresent
           args:
             - "-target=distributor"
@@ -1550,11 +1550,11 @@ metadata:
   annotations:
     {}
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: gateway
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   name: mimir-gateway
   namespace: "default"
@@ -1573,14 +1573,14 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: mimir-distributed-6.2.2
+        helm.sh/chart: mimir-distributed-6.2.3
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: "3.2.3"
+        app.kubernetes.io/version: "3.2.7"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: gateway
       annotations:
-        checksum/config: c301548cf759641c6658d8b2701c1eaf2c34902b776e7773fad0756ae94a8fd4
+        checksum/config: 43d41b5e4eb1226b7c20aa873d500ecdd257626f737d68b886f33a4bbd604a9b
       namespace: "default"
     spec:
       serviceAccountName: mimir
@@ -1668,11 +1668,11 @@ metadata:
   annotations:
     {}
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: overrides-exporter
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   name: mimir-overrides-exporter
   namespace: "default"
@@ -1691,14 +1691,14 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: mimir-distributed-6.2.2
+        helm.sh/chart: mimir-distributed-6.2.3
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: "3.2.3"
+        app.kubernetes.io/version: "3.2.7"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: overrides-exporter
       annotations:
-        checksum/config: 25456ed668dd3929ffe6ec8bac98e19fe9787a6eb97ce485b9b260b1e0fa8c0b
+        checksum/config: e6e465edd4d283eedd7518b33920218bd1a685cc9f8efd3c4260b51299074344
       namespace: "default"
     spec:
       serviceAccountName: mimir
@@ -1711,7 +1711,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: overrides-exporter
-          image: docker.io/grafana/mimir:3.2.3
+          image: docker.io/grafana/mimir:3.2.7
           imagePullPolicy: IfNotPresent
           args:
             - "-target=overrides-exporter"
@@ -1787,12 +1787,12 @@ kind: Deployment
 metadata:
   name: mimir-querier
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: querier
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -1813,15 +1813,15 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: mimir-distributed-6.2.2
+        helm.sh/chart: mimir-distributed-6.2.3
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: "3.2.3"
+        app.kubernetes.io/version: "3.2.7"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: querier
         app.kubernetes.io/part-of: memberlist
       annotations:
-        checksum/config: 25456ed668dd3929ffe6ec8bac98e19fe9787a6eb97ce485b9b260b1e0fa8c0b
+        checksum/config: e6e465edd4d283eedd7518b33920218bd1a685cc9f8efd3c4260b51299074344
     spec:
       serviceAccountName: mimir
       securityContext:
@@ -1833,7 +1833,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: querier
-          image: docker.io/grafana/mimir:3.2.3
+          image: docker.io/grafana/mimir:3.2.7
           imagePullPolicy: IfNotPresent
           args:
             - "-target=querier"
@@ -1921,11 +1921,11 @@ kind: Deployment
 metadata:
   name: mimir-query-frontend
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: query-frontend
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -1946,14 +1946,14 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: mimir-distributed-6.2.2
+        helm.sh/chart: mimir-distributed-6.2.3
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: "3.2.3"
+        app.kubernetes.io/version: "3.2.7"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: query-frontend
       annotations:
-        checksum/config: 25456ed668dd3929ffe6ec8bac98e19fe9787a6eb97ce485b9b260b1e0fa8c0b
+        checksum/config: e6e465edd4d283eedd7518b33920218bd1a685cc9f8efd3c4260b51299074344
       namespace: "default"
     spec:
       serviceAccountName: mimir
@@ -1966,7 +1966,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: query-frontend
-          image: docker.io/grafana/mimir:3.2.3
+          image: docker.io/grafana/mimir:3.2.7
           imagePullPolicy: IfNotPresent
           args:
             - "-target=query-frontend"
@@ -2052,11 +2052,11 @@ metadata:
   name: mimir-query-scheduler
   namespace: "default"
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: query-scheduler
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -2075,14 +2075,14 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: mimir-distributed-6.2.2
+        helm.sh/chart: mimir-distributed-6.2.3
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: "3.2.3"
+        app.kubernetes.io/version: "3.2.7"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: query-scheduler
       annotations:
-        checksum/config: 25456ed668dd3929ffe6ec8bac98e19fe9787a6eb97ce485b9b260b1e0fa8c0b
+        checksum/config: e6e465edd4d283eedd7518b33920218bd1a685cc9f8efd3c4260b51299074344
     spec:
       serviceAccountName: mimir
       securityContext:
@@ -2094,7 +2094,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: query-scheduler
-          image: docker.io/grafana/mimir:3.2.3
+          image: docker.io/grafana/mimir:3.2.7
           imagePullPolicy: IfNotPresent
           args:
             - "-target=query-scheduler"
@@ -2176,12 +2176,12 @@ kind: Deployment
 metadata:
   name: mimir-ruler
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: ruler
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -2201,15 +2201,15 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: mimir-distributed-6.2.2
+        helm.sh/chart: mimir-distributed-6.2.3
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: "3.2.3"
+        app.kubernetes.io/version: "3.2.7"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: ruler
         app.kubernetes.io/part-of: memberlist
       annotations:
-        checksum/config: 25456ed668dd3929ffe6ec8bac98e19fe9787a6eb97ce485b9b260b1e0fa8c0b
+        checksum/config: e6e465edd4d283eedd7518b33920218bd1a685cc9f8efd3c4260b51299074344
       namespace: "default"
     spec:
       serviceAccountName: mimir
@@ -2222,7 +2222,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: ruler
-          image: docker.io/grafana/mimir:3.2.3
+          image: docker.io/grafana/mimir:3.2.7
           imagePullPolicy: IfNotPresent
           args:
             - "-target=ruler"
@@ -2310,12 +2310,12 @@ kind: StatefulSet
 metadata:
   name: mimir-alertmanager
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: alertmanager
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -2344,16 +2344,16 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: mimir-distributed-6.2.2
+        helm.sh/chart: mimir-distributed-6.2.3
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: "3.2.3"
+        app.kubernetes.io/version: "3.2.7"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: alertmanager
         app.kubernetes.io/part-of: memberlist
       annotations:
-        checksum/config: 25456ed668dd3929ffe6ec8bac98e19fe9787a6eb97ce485b9b260b1e0fa8c0b
-        checksum/alertmanager-fallback-config: 3e4189aeb251dfe6ee8d61948d761e921f89b3c92960a297632913ebe5987d91
+        checksum/config: e6e465edd4d283eedd7518b33920218bd1a685cc9f8efd3c4260b51299074344
+        checksum/alertmanager-fallback-config: 5349d7be5001db513d244089f8f11d282bc38e20929e5ab472d51d86a28f9b55
       namespace: "default"
     spec:
       serviceAccountName: mimir
@@ -2393,7 +2393,7 @@ spec:
             name: mimir-alertmanager-fallback-config
       containers:
         - name: alertmanager
-          image: docker.io/grafana/mimir:3.2.3
+          image: docker.io/grafana/mimir:3.2.7
           imagePullPolicy: IfNotPresent
           args:
             - "-target=alertmanager"
@@ -2463,12 +2463,12 @@ kind: StatefulSet
 metadata:
   name: mimir-compactor
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: compactor
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -2498,15 +2498,15 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: mimir-distributed-6.2.2
+        helm.sh/chart: mimir-distributed-6.2.3
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: "3.2.3"
+        app.kubernetes.io/version: "3.2.7"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: compactor
         app.kubernetes.io/part-of: memberlist
       annotations:
-        checksum/config: 25456ed668dd3929ffe6ec8bac98e19fe9787a6eb97ce485b9b260b1e0fa8c0b
+        checksum/config: e6e465edd4d283eedd7518b33920218bd1a685cc9f8efd3c4260b51299074344
       namespace: "default"
     spec:
       serviceAccountName: mimir
@@ -2541,7 +2541,7 @@ spec:
           emptyDir: {}
       containers:
         - name: compactor
-          image: docker.io/grafana/mimir:3.2.3
+          image: docker.io/grafana/mimir:3.2.7
           imagePullPolicy: IfNotPresent
           args:
             - "-target=compactor"
@@ -2602,12 +2602,12 @@ kind: StatefulSet
 metadata:
   name: mimir-ingester-zone-a
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: ingester
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     name: "ingester-zone-a"
     rollout-group: ingester
@@ -2646,10 +2646,10 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: mimir-distributed-6.2.2
+        helm.sh/chart: mimir-distributed-6.2.3
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: "3.2.3"
+        app.kubernetes.io/version: "3.2.7"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: ingester
         app.kubernetes.io/part-of: memberlist
@@ -2657,7 +2657,7 @@ spec:
         rollout-group: ingester
         zone: zone-a
       annotations:
-        checksum/config: 25456ed668dd3929ffe6ec8bac98e19fe9787a6eb97ce485b9b260b1e0fa8c0b
+        checksum/config: e6e465edd4d283eedd7518b33920218bd1a685cc9f8efd3c4260b51299074344
       namespace: "default"
     spec:
       serviceAccountName: mimir
@@ -2692,7 +2692,7 @@ spec:
           emptyDir: {}
       containers:
         - name: ingester
-          image: docker.io/grafana/mimir:3.2.3
+          image: docker.io/grafana/mimir:3.2.7
           imagePullPolicy: IfNotPresent
           args:
             - "-target=ingester"
@@ -2758,12 +2758,12 @@ kind: StatefulSet
 metadata:
   name: mimir-ingester-zone-b
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: ingester
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     name: "ingester-zone-b"
     rollout-group: ingester
@@ -2774,7 +2774,6 @@ metadata:
     rollout-max-unavailable: "50"
     grafana.com/prepare-downscale-http-path: ingester/prepare-shutdown
     grafana.com/prepare-downscale-http-port: "8080"
-    grafana.com/rollout-downscale-leader: mimir-ingester-zone-a
   namespace: "default"
 spec:
   podManagementPolicy: Parallel
@@ -2803,10 +2802,10 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: mimir-distributed-6.2.2
+        helm.sh/chart: mimir-distributed-6.2.3
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: "3.2.3"
+        app.kubernetes.io/version: "3.2.7"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: ingester
         app.kubernetes.io/part-of: memberlist
@@ -2814,7 +2813,7 @@ spec:
         rollout-group: ingester
         zone: zone-b
       annotations:
-        checksum/config: 25456ed668dd3929ffe6ec8bac98e19fe9787a6eb97ce485b9b260b1e0fa8c0b
+        checksum/config: e6e465edd4d283eedd7518b33920218bd1a685cc9f8efd3c4260b51299074344
       namespace: "default"
     spec:
       serviceAccountName: mimir
@@ -2849,7 +2848,7 @@ spec:
           emptyDir: {}
       containers:
         - name: ingester
-          image: docker.io/grafana/mimir:3.2.3
+          image: docker.io/grafana/mimir:3.2.7
           imagePullPolicy: IfNotPresent
           args:
             - "-target=ingester"
@@ -2915,12 +2914,12 @@ kind: StatefulSet
 metadata:
   name: mimir-ingester-zone-c
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: ingester
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     name: "ingester-zone-c"
     rollout-group: ingester
@@ -2931,7 +2930,6 @@ metadata:
     rollout-max-unavailable: "50"
     grafana.com/prepare-downscale-http-path: ingester/prepare-shutdown
     grafana.com/prepare-downscale-http-port: "8080"
-    grafana.com/rollout-downscale-leader: mimir-ingester-zone-b
   namespace: "default"
 spec:
   podManagementPolicy: Parallel
@@ -2960,10 +2958,10 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: mimir-distributed-6.2.2
+        helm.sh/chart: mimir-distributed-6.2.3
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: "3.2.3"
+        app.kubernetes.io/version: "3.2.7"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: ingester
         app.kubernetes.io/part-of: memberlist
@@ -2971,7 +2969,7 @@ spec:
         rollout-group: ingester
         zone: zone-c
       annotations:
-        checksum/config: 25456ed668dd3929ffe6ec8bac98e19fe9787a6eb97ce485b9b260b1e0fa8c0b
+        checksum/config: e6e465edd4d283eedd7518b33920218bd1a685cc9f8efd3c4260b51299074344
       namespace: "default"
     spec:
       serviceAccountName: mimir
@@ -3006,7 +3004,7 @@ spec:
           emptyDir: {}
       containers:
         - name: ingester
-          image: docker.io/grafana/mimir:3.2.3
+          image: docker.io/grafana/mimir:3.2.7
           imagePullPolicy: IfNotPresent
           args:
             - "-target=ingester"
@@ -3072,11 +3070,11 @@ kind: StatefulSet
 metadata:
   name: mimir-kafka
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: kafka
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     {}
@@ -3093,14 +3091,14 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: mimir-distributed-6.2.2
+        helm.sh/chart: mimir-distributed-6.2.3
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: "3.2.3"
+        app.kubernetes.io/version: "3.2.7"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: kafka
       annotations:
-        checksum/config: 25456ed668dd3929ffe6ec8bac98e19fe9787a6eb97ce485b9b260b1e0fa8c0b
+        checksum/config: e6e465edd4d283eedd7518b33920218bd1a685cc9f8efd3c4260b51299074344
       namespace: "default"
     spec:
       serviceAccountName: mimir
@@ -3215,12 +3213,12 @@ kind: StatefulSet
 metadata:
   name: mimir-store-gateway-zone-a
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: store-gateway
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     name: "store-gateway-zone-a"
     rollout-group: store-gateway
@@ -3259,10 +3257,10 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: mimir-distributed-6.2.2
+        helm.sh/chart: mimir-distributed-6.2.3
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: "3.2.3"
+        app.kubernetes.io/version: "3.2.7"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: store-gateway
         app.kubernetes.io/part-of: memberlist
@@ -3270,7 +3268,7 @@ spec:
         rollout-group: store-gateway
         zone: zone-a
       annotations:
-        checksum/config: 25456ed668dd3929ffe6ec8bac98e19fe9787a6eb97ce485b9b260b1e0fa8c0b
+        checksum/config: e6e465edd4d283eedd7518b33920218bd1a685cc9f8efd3c4260b51299074344
       namespace: "default"
     spec:
       serviceAccountName: mimir
@@ -3305,7 +3303,7 @@ spec:
           emptyDir: {}
       containers:
         - name: store-gateway
-          image: docker.io/grafana/mimir:3.2.3
+          image: docker.io/grafana/mimir:3.2.7
           imagePullPolicy: IfNotPresent
           args:
             - "-target=store-gateway"
@@ -3373,12 +3371,12 @@ kind: StatefulSet
 metadata:
   name: mimir-store-gateway-zone-b
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: store-gateway
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     name: "store-gateway-zone-b"
     rollout-group: store-gateway
@@ -3389,7 +3387,6 @@ metadata:
     rollout-max-unavailable: "50"
     grafana.com/prepare-downscale-http-path: store-gateway/prepare-shutdown
     grafana.com/prepare-downscale-http-port: "8080"
-    grafana.com/rollout-downscale-leader: mimir-store-gateway-zone-a
   namespace: "default"
 spec:
   podManagementPolicy: OrderedReady
@@ -3418,10 +3415,10 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: mimir-distributed-6.2.2
+        helm.sh/chart: mimir-distributed-6.2.3
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: "3.2.3"
+        app.kubernetes.io/version: "3.2.7"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: store-gateway
         app.kubernetes.io/part-of: memberlist
@@ -3429,7 +3426,7 @@ spec:
         rollout-group: store-gateway
         zone: zone-b
       annotations:
-        checksum/config: 25456ed668dd3929ffe6ec8bac98e19fe9787a6eb97ce485b9b260b1e0fa8c0b
+        checksum/config: e6e465edd4d283eedd7518b33920218bd1a685cc9f8efd3c4260b51299074344
       namespace: "default"
     spec:
       serviceAccountName: mimir
@@ -3464,7 +3461,7 @@ spec:
           emptyDir: {}
       containers:
         - name: store-gateway
-          image: docker.io/grafana/mimir:3.2.3
+          image: docker.io/grafana/mimir:3.2.7
           imagePullPolicy: IfNotPresent
           args:
             - "-target=store-gateway"
@@ -3532,12 +3529,12 @@ kind: StatefulSet
 metadata:
   name: mimir-store-gateway-zone-c
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: store-gateway
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
     name: "store-gateway-zone-c"
     rollout-group: store-gateway
@@ -3548,7 +3545,6 @@ metadata:
     rollout-max-unavailable: "50"
     grafana.com/prepare-downscale-http-path: store-gateway/prepare-shutdown
     grafana.com/prepare-downscale-http-port: "8080"
-    grafana.com/rollout-downscale-leader: mimir-store-gateway-zone-b
   namespace: "default"
 spec:
   podManagementPolicy: OrderedReady
@@ -3577,10 +3573,10 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: mimir-distributed-6.2.2
+        helm.sh/chart: mimir-distributed-6.2.3
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: "3.2.3"
+        app.kubernetes.io/version: "3.2.7"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: store-gateway
         app.kubernetes.io/part-of: memberlist
@@ -3588,7 +3584,7 @@ spec:
         rollout-group: store-gateway
         zone: zone-c
       annotations:
-        checksum/config: 25456ed668dd3929ffe6ec8bac98e19fe9787a6eb97ce485b9b260b1e0fa8c0b
+        checksum/config: e6e465edd4d283eedd7518b33920218bd1a685cc9f8efd3c4260b51299074344
       namespace: "default"
     spec:
       serviceAccountName: mimir
@@ -3623,7 +3619,7 @@ spec:
           emptyDir: {}
       containers:
         - name: store-gateway
-          image: docker.io/grafana/mimir:3.2.3
+          image: docker.io/grafana/mimir:3.2.7
           imagePullPolicy: IfNotPresent
           args:
             - "-target=store-gateway"
@@ -3714,11 +3710,11 @@ kind: Job
 metadata:
   name: mimir-smoke-test
   labels:
-    helm.sh/chart: mimir-distributed-6.2.2
+    helm.sh/chart: mimir-distributed-6.2.3
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: smoke-test
-    app.kubernetes.io/version: "3.2.3"
+    app.kubernetes.io/version: "3.2.7"
     app.kubernetes.io/managed-by: Helm
   annotations:
     "helm.sh/hook": test
@@ -3730,10 +3726,10 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: mimir-distributed-6.2.2
+        helm.sh/chart: mimir-distributed-6.2.3
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: "3.2.3"
+        app.kubernetes.io/version: "3.2.7"
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/component: smoke-test
     spec:
@@ -3749,7 +3745,7 @@ spec:
         []
       containers:
         - name: smoke-test
-          image: docker.io/grafana/mimir:3.2.3
+          image: docker.io/grafana/mimir:3.2.7
           imagePullPolicy: IfNotPresent
           args:
             - "-target=continuous-test"

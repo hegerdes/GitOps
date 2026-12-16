@@ -7,7 +7,7 @@ metadata:
     app.kubernetes.io/instance: "k8s-scaler-0"
     app.kubernetes.io/name: "hetzner-cluster-autoscaler"
     app.kubernetes.io/managed-by: "Helm"
-    helm.sh/chart: "cluster-autoscaler-9.60.0"
+    helm.sh/chart: "cluster-autoscaler-9.61.0"
   name: k8s-scaler-0-hetzner-cluster-autoscaler
   namespace: default
 spec:
@@ -16,7 +16,6 @@ spec:
       app.kubernetes.io/instance: "k8s-scaler-0"
       app.kubernetes.io/name: "hetzner-cluster-autoscaler"
   maxUnavailable: 1
-
 ---
 # Source: cluster-autoscaler/templates/serviceaccount.yaml
 apiVersion: v1
@@ -26,7 +25,7 @@ metadata:
     app.kubernetes.io/instance: "k8s-scaler-0"
     app.kubernetes.io/name: "hetzner-cluster-autoscaler"
     app.kubernetes.io/managed-by: "Helm"
-    helm.sh/chart: "cluster-autoscaler-9.60.0"
+    helm.sh/chart: "cluster-autoscaler-9.61.0"
   name: cluster-autoscaler
   namespace: default
 automountServiceAccountToken: true
@@ -40,7 +39,7 @@ metadata:
     app.kubernetes.io/instance: "k8s-scaler-0"
     app.kubernetes.io/name: "hetzner-cluster-autoscaler"
     app.kubernetes.io/managed-by: "Helm"
-    helm.sh/chart: "cluster-autoscaler-9.60.0"
+    helm.sh/chart: "cluster-autoscaler-9.61.0"
   name: k8s-scaler-0-hetzner-cluster-autoscaler
 rules:
   - apiGroups:
@@ -233,7 +232,7 @@ metadata:
     app.kubernetes.io/instance: "k8s-scaler-0"
     app.kubernetes.io/name: "hetzner-cluster-autoscaler"
     app.kubernetes.io/managed-by: "Helm"
-    helm.sh/chart: "cluster-autoscaler-9.60.0"
+    helm.sh/chart: "cluster-autoscaler-9.61.0"
   name: k8s-scaler-0-hetzner-cluster-autoscaler
 roleRef:
   apiGroup: rbac.authorization.k8s.io
@@ -252,7 +251,7 @@ metadata:
     app.kubernetes.io/instance: "k8s-scaler-0"
     app.kubernetes.io/name: "hetzner-cluster-autoscaler"
     app.kubernetes.io/managed-by: "Helm"
-    helm.sh/chart: "cluster-autoscaler-9.60.0"
+    helm.sh/chart: "cluster-autoscaler-9.61.0"
   name: k8s-scaler-0-hetzner-cluster-autoscaler
   namespace: default
 rules:
@@ -281,7 +280,7 @@ metadata:
     app.kubernetes.io/instance: "k8s-scaler-0"
     app.kubernetes.io/name: "hetzner-cluster-autoscaler"
     app.kubernetes.io/managed-by: "Helm"
-    helm.sh/chart: "cluster-autoscaler-9.60.0"
+    helm.sh/chart: "cluster-autoscaler-9.61.0"
   name: k8s-scaler-0-hetzner-cluster-autoscaler
   namespace: default
 roleRef:
@@ -301,7 +300,7 @@ metadata:
     app.kubernetes.io/instance: "k8s-scaler-0"
     app.kubernetes.io/name: "hetzner-cluster-autoscaler"
     app.kubernetes.io/managed-by: "Helm"
-    helm.sh/chart: "cluster-autoscaler-9.60.0"
+    helm.sh/chart: "cluster-autoscaler-9.61.0"
   name: k8s-scaler-0-hetzner-cluster-autoscaler
   namespace: default
 spec:
@@ -326,7 +325,7 @@ metadata:
     app.kubernetes.io/instance: "k8s-scaler-0"
     app.kubernetes.io/name: "hetzner-cluster-autoscaler"
     app.kubernetes.io/managed-by: "Helm"
-    helm.sh/chart: "cluster-autoscaler-9.60.0"
+    helm.sh/chart: "cluster-autoscaler-9.61.0"
   name: k8s-scaler-0-hetzner-cluster-autoscaler
   namespace: default
 spec:

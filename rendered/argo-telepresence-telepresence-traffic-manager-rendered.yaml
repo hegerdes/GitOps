@@ -9,8 +9,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
 
 ---
@@ -24,13 +24,13 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
 data:
-  ca.crt: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURKRENDQWd5Z0F3SUJBZ0lSQUxwWk8zcjNDUkdKT21SS09vNG00NEF3RFFZSktvWklodmNOQVFFTEJRQXcKSERFYU1CZ0dBMVVFQXhNUllXZGxiblF0YVc1cVpXTjBiM0l0WTJFd0hoY05Nall4TVRJeE1qQXhOekF5V2hjTgpNamN4TVRJeE1qQXhOekF5V2pBY01Sb3dHQVlEVlFRREV4RmhaMlZ1ZEMxcGJtcGxZM1J2Y2kxallUQ0NBU0l3CkRRWUpLb1pJaHZjTkFRRUJCUUFEZ2dFUEFEQ0NBUW9DZ2dFQkFMQmwvZ2F4RFYwVVF0TDkrWTJqTWNCTzBLODEKZHEyeTYvSENoOTN5Z3BMcU1XTWJsYkFMOUhEeW8yRGNndmJPWlVEOTg1MGpGbXZXYmZqRUtrcmEwMGZuVlh1RQpTcWxuSWZUMVBUOVJITGErWlQwRzBaS1FjZHZkb0tabG51SCtxVEtjUXVWYzV0Y3dZSWwxcFhRcWo5WmdtR0FDCnVYOStkYXpONk9mWW9KMXI2Z2JtZXUxMzZuS3dKckpISitRMUVURkVxUmIxYTI2NUE2RXprOFZPc0Rmb0l4VjIKSVljdmducjR1RTNLQ21xVzdyUldZMUM3Ym9TUkpvb1B4cDFVVUJsTnlYaUE3QTVNUElSMm96MzhyR0NOV0FMUwpMOTZocmNjclpUcy84VXBzT2puRE9aZWpBdEs5RkcwKzR1aDdNbG9KK2lJRmpWWXFTMnNWWWFNNlZ5a0NBd0VBCkFhTmhNRjh3RGdZRFZSMFBBUUgvQkFRREFnS2tNQjBHQTFVZEpRUVdNQlFHQ0NzR0FRVUZCd01CQmdnckJnRUYKQlFjREFqQVBCZ05WSFJNQkFmOEVCVEFEQVFIL01CMEdBMVVkRGdRV0JCVEpjTGt3Y1FrMEgxK01WTXlSRVlaMQpSMFZMVXpBTkJna3Foa2lHOXcwQkFRc0ZBQU9DQVFFQUZWM2tBSlk0dmo5Q3pjSE5tVUhPTU13L2Y4NlJsZnRuCjNzR1JxaW9kamQ4bDNnQ3R4bkRuZk1PTUlCL3BUdE51ZmpGeHE1UndqeStMcVZVU2x4N2dHdXB4VXJNTGFpQ0MKWGt6Z0Z3VXhGQklqby90R3NJMHh1djRabjlPRU5iNldjUlYrYlpNdHhsbEk1L0FHRzV3VlQwSzUvbmJrTVRvdwpPd2lWRGpsTTBtNDQreVcwd1hjYXQzVlN4eGVpSTU0YXE4SFo3K3I4MU9ZTW5TYk5pUUJYS1RPMXl0TDNsOEZGCmZ1Vk5YUTVNUmNXN3dxdWJEcEROWkN2UHlzOFJTZHptdEduN1BNNU1KWDR2Mk00NitJd3ZXOC9DT0FmK2lmZk0KSUk3VVRub1Z0VjQ3Y1J4TCtnbGVITkY2cjlTY2dMM0RlMldUVStZbjBIcy9hV2l1eGo5OStRPT0KLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQo=
-  tls.crt: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURZVENDQWttZ0F3SUJBZ0lSQUpSSVNSczdlUmM4cHdBQ1BKM3poUVl3RFFZSktvWklodmNOQVFFTEJRQXcKSERFYU1CZ0dBMVVFQXhNUllXZGxiblF0YVc1cVpXTjBiM0l0WTJFd0hoY05Nall4TVRJeE1qQXhOekF5V2hjTgpNamN4TVRJeE1qQXhOekF5V2pBWk1SY3dGUVlEVlFRREV3NWhaMlZ1ZEMxcGJtcGxZM1J2Y2pDQ0FTSXdEUVlKCktvWklodmNOQVFFQkJRQURnZ0VQQURDQ0FRb0NnZ0VCQUxEcUpQMGh5bUNCa21vYUY1VGdNeGh0aWVvcEYzKzUKZ0d0UXI3eXFEcUVjRCtzWWNvMHBFRlptbUNKclM0REtjUG5BZnJ5SUhJcHcvemdQaHNHb3JnM3ZPaXJZSnhzZgpnQThuQi9aWk04QTZQazF4N3RzczZHSmhuTmtZbUl5SGc3cTBPUk10a0lvSE1SU2RnbHl5Z0hJR055SzRMN3ZuClV2U3krMFNhM3RJQVVrMFRIM0MxQnZmdFdld3dXYXFwSWRDWW9YUWJHTUoxaG56azNJYTRzZXBrWEpUKytkMnEKaWgzc3dxdGFCZkVtSFovNmpxUXkvbnlkdFhkOTUwbFJFc1JyYW5ESVZvQXoxRU0zUUFKSTVCaUpxZEV3dUJnaAp0Z0Npa0paZkFraEwveGtiWHE4YXV6MU82NW5NR1NTUVpFeGVsMnljejhEYVpOZlZQMXpoQWRFQ0F3RUFBYU9CCm9EQ0JuVEFPQmdOVkhROEJBZjhFQkFNQ0JhQXdIUVlEVlIwbEJCWXdGQVlJS3dZQkJRVUhBd0VHQ0NzR0FRVUYKQndNQ01Bd0dBMVVkRXdFQi93UUNNQUF3SHdZRFZSMGpCQmd3Rm9BVXlYQzVNSEVKTkI5ZmpGVE1rUkdHZFVkRgpTMU13UFFZRFZSMFJCRFl3TklJV1lXZGxiblF0YVc1cVpXTjBiM0l1WkdWbVlYVnNkSUlhWVdkbGJuUXRhVzVxClpXTjBiM0l1WkdWbVlYVnNkQzV6ZG1Nd0RRWUpLb1pJaHZjTkFRRUxCUUFEZ2dFQkFIVFVJYXlCUCtIeThBMWMKV1A5K1lITWxlUS9pR3VqQzk3d1ZjMVJXeUlOdVZLaGk5YzRQdW8yV1NsSzdvRTQvYitHMURFRDVhSkhxUjIwQworcGE5L3FHaE1BalZWM3BOVDd4cXlYcjVQQ2U1YnRqaThqL2xSaE9LYmJDNFd2dlQ2S0wwSlN3WlhmbkJtZnc0Ckh5WEUwWkZROWpsOVNINkRyMVAwd1dsaXdCVHRwS005VUFGa3R6NnlKT2ZNWWdkOHpaVndYckdWVWRpUFJpNmIKY3VDT0EvQkhlQzg1ZFd1TzVyYWdrUjNkbEg2Ykp4UElTdklZSnplclVpeVFNeFVCVUpYd3dCcHlXTFhCNkt1RgpFK0dleDZqaWJUUE42VjFuRzZXSEtXLy9nV1JWeEpDUlA3eUNTSHBZV2t1eENyNDhYeERnbnovT0Q1Z3dTTHNMCndtemZIUW89Ci0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K
-  tls.key: LS0tLS1CRUdJTiBSU0EgUFJJVkFURSBLRVktLS0tLQpNSUlFb3dJQkFBS0NBUUVBc09vay9TSEtZSUdTYWhvWGxPQXpHRzJKNmlrWGY3bUFhMUN2dktvT29Sd1A2eGh5CmpTa1FWbWFZSW10TGdNcHcrY0IrdklnY2luRC9PQStHd2FpdURlODZLdGduR3grQUR5Y0g5bGt6d0RvK1RYSHUKMnl6b1ltR2MyUmlZakllRHVyUTVFeTJRaWdjeEZKMkNYTEtBY2dZM0lyZ3Z1K2RTOUxMN1JKcmUwZ0JTVFJNZgpjTFVHOSsxWjdEQlpxcWtoMEppaGRCc1l3bldHZk9UY2hyaXg2bVJjbFA3NTNhcUtIZXpDcTFvRjhTWWRuL3FPCnBETCtmSjIxZDMzblNWRVN4R3RxY01oV2dEUFVRemRBQWtqa0dJbXAwVEM0R0NHMkFLS1FsbDhDU0V2L0dSdGUKcnhxN1BVN3JtY3daSkpCa1RGNlhiSnpQd05wazE5VS9YT0VCMFFJREFRQUJBb0lCQUQ0Z3pBS1ZKa1FEM000awpBWm9IcmduckZkN0V0WHJtUXlIc3dQcHBZaC9VQWdjV204dlUydWJzdW9xRDBZMFdDdHk2YkFkN2FVSjQ4amZXCnhBVW9YbytJTG80elFIQjIvSHJWd3ljUkptcGdTZGJhcHY0VFpEeUFlUnVJVnJJck9PaU5OK256TzJvdG9sL1IKL0tEZkV0cDRNazZnRGl0WHpqc2V5N3pKQW0wT21FYmxIK2trN0JUZDNCaTExYUJJSWZYSGk0dUc0LzlYYUhKTApwcW11eGF4R2JUT2FrTnlPdnM4UTJlRnZyNUVmSDlSeTlqcjErN0VpSmpOMS9hekVHVG9uQ3BSc3FUMytqUUZECk4yL01QOUI4dERKMHZNdXFsZ3FkMHQxM1FaOGxJUm9HbHRRK0lxelhyd3dWVEhvS2IweWt0UWd1TUhQOE9qMnAKRVBDL29QMENnWUVBM0pBUGZjcFdnbzNOR1EwQWZRbjNZb2t1WVNxcWV5U2NZT29RcmhMUDJxbWVYR1pxdUtXeQpBVHdpRXhMQ29zdnpDYmRvWGhCRnVtV2JNQndNM1BFb1NsY0lpOEoyLzY1LytWeW1PSHJOd1A0U0dFb1o3SGhtClgxY0ZpRk1EUmxteGlEc1dpV1E3cEN0RGpHTFd2Z3JDY3I4RXlpalVidi9EWjZ4YmRtcDdZcjhDZ1lFQXpWYk0KZnZuVzQ4bDhWTjF1SmR5SFVoaEU5bTJiam5QL2tZK0pDS0ZYeDR2cnFKTlFMOVRzWEtMV25FNG1FMDRsdXdGeAozbzV0K2VXZjY5eVVYYm4zeStmekZibHdML3NZSHBOL0EyRlBTenBHQ2x0bDNnZEFRSzVQRTE4NGRpYmcyVngrCkxYVG9CZC9SdTVzOXZVSlR3MFNKMHY2VlBOWG5vcEtnOFdkb0QyOENnWUEzcEN3VVNyZ2FSVldKVFV0alArRmwKdlQrekNZVnFmV2pwMWdLUk4zT3lNUG9mUzBML0ErWHRBOU9BeGtuTnNlL0U4cnpraGV4aFFvS3MxMWF6WWk4TQoyZm53OEFUL0tYRmxZZWNZOW5uemh1VGZ0Y25tYXRWQWxmNXlUcWJUMTRxKzJGRXVKZGdaNlVRb0pVTVJQRHVqCm9PYS9iUjl5UlJseGpQeWgyZWo0bHdLQmdRQ2h0MEJxcUIxRFhJV2MySjlORmpkRXduUmRsOGt4RWM0dk4xbjMKQUFwL3o0U1RTU0dYNmhzVWdmSi9PMVRsVTJDSHZRV08vNkZCZEVUVW51NENPdG9iTHR2Vk9peE92WFFyY0lKUgppU3ZIMVdjZjlRZHZLMHJCSmdhRS9UTWNhbFlmR2FjTjZjcHFCZkhKek9OODBHWGpuWERtU1RZRHFYczZJRHk4Cm9uSGo1UUtCZ0hrZmd3T3h6WVk3eGhhM1FsdXg3YzRlaFk0aHRVS04zTVRxNmNxRFN5b1VtWExNTXhyWEdhMGoKQkFlc2ZncTVzYndnNW5WT2ZzWXdkTmtpcW9nTTdGSmRWU0RnUHFJaXlRQXJlZklpeTQ4dk1WQVVoWGYvQzdmZwpwR015RkJ5ZXN4R2paQnU3djUyeTVMWjQ5S1hqRWpPVC9NbDFSUDR6QkRnWG9Uam80T3JpCi0tLS0tRU5EIFJTQSBQUklWQVRFIEtFWS0tLS0tCg==
+  ca.crt: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURKRENDQWd5Z0F3SUJBZ0lSQUs0aFUrRjJpdnIyR2hwWjNqY3A3amt3RFFZSktvWklodmNOQVFFTEJRQXcKSERFYU1CZ0dBMVVFQXhNUllXZGxiblF0YVc1cVpXTjBiM0l0WTJFd0hoY05Nall4TWpFMk1qQXdNRFV6V2hjTgpNamN4TWpFMk1qQXdNRFV6V2pBY01Sb3dHQVlEVlFRREV4RmhaMlZ1ZEMxcGJtcGxZM1J2Y2kxallUQ0NBU0l3CkRRWUpLb1pJaHZjTkFRRUJCUUFEZ2dFUEFEQ0NBUW9DZ2dFQkFLN3BlbXB3KzcxdjhhV21lNUU1TGJjdTJOQWUKdFJmekxVaHhpL0N0aHFuMzBMdkRvbm9lc0sxdjVCdXZWdzB4MUp2ZUtwdjd5dXVxR2h4ZHFUdUhuOGYvaFgxOApkZ3FYbkRrM0Q1S3BlQndKbWxDQkVOV3ZoZFN0d0FKb2JmOER0QVNRTlA0UEQ3SVU1ejJ2QTF3OU1xY1huZDREClB1UGlBQWlJaDcyc1lWcm9VSiszc2JLdWRZOFp1dFZELzZmZzd3YjZJZzl4OFd2NEYzVmhsZlJBaTNkOURuUWgKaU1TcXl5S3FIQjBQdDhOckpNWFdDT1EyQUhIQ0t4dDY4NWx5dDJkajVjL0VaQlBUY0g0QW9oNEcxSjBmSzY4YQpBUDJrQXVycXdBb2Z3NWwrd1lCd2w4S1J0Zk9mZitFZWxPMCtZRS92QmxwNlNBeThMYzhmYXErT09wa0NBd0VBCkFhTmhNRjh3RGdZRFZSMFBBUUgvQkFRREFnS2tNQjBHQTFVZEpRUVdNQlFHQ0NzR0FRVUZCd01CQmdnckJnRUYKQlFjREFqQVBCZ05WSFJNQkFmOEVCVEFEQVFIL01CMEdBMVVkRGdRV0JCUnFHaTdmeUtBT1c2VGpVazlUUlg4YQpYRnY2TFRBTkJna3Foa2lHOXcwQkFRc0ZBQU9DQVFFQUl6aHdmUnVDN0NQNTJPQXN2RVlnL0FaRmpldjFHbGc2CjBKNUJib0JPOHBscXlKbWJ2b3ZJNC9rMlFROFliK0FDYjQvdTNOeExoTFhBMzF3VktNT3grTTFueThPTW0wQlEKQ0VUYlZJRDZvUk9qVVc2N3c3bEJ5NldxdmZ6TjFtdVVLYzlXOFVpTHNNZVNVRXNORFlwZlQwdnJMbDhic3VtbQpZWlA5dGVIWXhaUm9KanQ5QXRibmozT1hoekV1QWFqZmhpbXFDbXp1cEtjYkhJSHArbnpPaWh4cW9vUU5zdlVHCnZ4Zlg3aW9ZWVFYWEhoTzBOeXhOZVpySFFSY2V1R0J2YURMamlRSGpRU0plTmtMVnd3cTl2TkVFUHZJS3RBNTcKMlZBaDQzSG5jWTdRTzFIUnJwMmhXRUFGeDhpV295d2MzVVlKT1M4TmE1NC83VzI3K3FQYWlnPT0KLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQo=
+  tls.crt: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURZVENDQWttZ0F3SUJBZ0lSQU5rMHZRVlVGQld0aGVtemx4bkFXYUl3RFFZSktvWklodmNOQVFFTEJRQXcKSERFYU1CZ0dBMVVFQXhNUllXZGxiblF0YVc1cVpXTjBiM0l0WTJFd0hoY05Nall4TWpFMk1qQXdNRFV6V2hjTgpNamN4TWpFMk1qQXdNRFV6V2pBWk1SY3dGUVlEVlFRREV3NWhaMlZ1ZEMxcGJtcGxZM1J2Y2pDQ0FTSXdEUVlKCktvWklodmNOQVFFQkJRQURnZ0VQQURDQ0FRb0NnZ0VCQU9lbmcyeXltd1p1M1FtUWFCOURrMkpCUjJUZDRTMVIKQTJCdUtsTElXZXhiSTlYTHVJZWY3b2VmQlpwS2ExUkZnZFBBRGFIaE5vbjUySEhUSldZSDBxazEyOGZTWjA3aQpSM3RFV1daYWFtWDdaMVFtMm1NVUp2MVI3TkNxbnBmL0w1cDVWYWtOK0pjUFEzc3crbnFqZXNFWG5KUlpMUFpUClJzL3V6blhQK2l0aVhRUU8yd0NHdDFJYVBSeGpJY1pqa2p0WU1Fd3djNlpkbDlMUTJpQzhvUlV0Yk1zYVRLMzIKbHgvMFEyR0pjd2ExbDkzSk5Hdy9SSnFjMUJJbFI4MTF3aHNRUXdVMVBaekFXZjkxZXVXMjdoNk5FSlhGeWxoLwpOamQ0NWZNck90bXVTSy9YUjE4UlozbFVDM1RHS2pqUC9hZFR3TmhSb2JueXVuYlJjRTdrKytrQ0F3RUFBYU9CCm9EQ0JuVEFPQmdOVkhROEJBZjhFQkFNQ0JhQXdIUVlEVlIwbEJCWXdGQVlJS3dZQkJRVUhBd0VHQ0NzR0FRVUYKQndNQ01Bd0dBMVVkRXdFQi93UUNNQUF3SHdZRFZSMGpCQmd3Rm9BVWFob3UzOGlnRGx1azQxSlBVMFYvR2x4YgoraTB3UFFZRFZSMFJCRFl3TklJV1lXZGxiblF0YVc1cVpXTjBiM0l1WkdWbVlYVnNkSUlhWVdkbGJuUXRhVzVxClpXTjBiM0l1WkdWbVlYVnNkQzV6ZG1Nd0RRWUpLb1pJaHZjTkFRRUxCUUFEZ2dFQkFBYzFQZUMrODhPZUVkVS8KK1gvQm5VcEtNQmx5Qi91UTJKaFY1SzdnVzZnbE9uVEZ5aWIxRjJ3ay9VZmZxbFp2RWRYWUk3M3g3MWRVUHprNwpGdXphOENOR05pKyt3Uy95MU5lcTlKaHFBNVpaai9VcUJzVGNoNDM2VE5TdU5MSFUxaWZRQmhiSzJyejlYRjVTClNMRmRDYXdIZ2lhckd4SVB6eWdnRHVFTEJVSEl1clJTNTFCWEgyRTlqVUFiR1BLd1FiZG5jSjZFNVBIbnNzN2UKT3dab1ZlRU53bXROU0RCQjVqbHQwU2ZXMi9nYlc4Y3l2QWlIV1dMRWRDT293Wk1McS9xa25mZ1ZaRXg4RVM5dQpjWVpUalJHdENlQkF4WjVaK1FQRFpIaVZHQjRJeS9XM1BNS2lOQmpVcG1xbDJqdExhK2J4ZGQ1VmZibjN2OUYzCkUrVEw5Yk09Ci0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K
+  tls.key: LS0tLS1CRUdJTiBSU0EgUFJJVkFURSBLRVktLS0tLQpNSUlFcEFJQkFBS0NBUUVBNTZlRGJMS2JCbTdkQ1pCb0gwT1RZa0ZIWk4zaExWRURZRzRxVXNoWjdGc2oxY3U0Cmg1L3VoNThGbWtwclZFV0IwOEFOb2VFMmlmblljZE1sWmdmU3FUWGJ4OUpuVHVKSGUwUlpabHBxWmZ0blZDYmEKWXhRbS9WSHMwS3FlbC84dm1ubFZxUTM0bHc5RGV6RDZlcU42d1JlY2xGa3M5bE5Heis3T2RjLzZLMkpkQkE3YgpBSWEzVWhvOUhHTWh4bU9TTzFnd1REQnpwbDJYMHREYUlMeWhGUzFzeXhwTXJmYVhIL1JEWVlsekJyV1gzY2swCmJEOUVtcHpVRWlWSHpYWENHeEJEQlRVOW5NQlovM1Y2NWJidUhvMFFsY1hLV0g4Mk4zamw4eXM2MmE1SXI5ZEgKWHhGbmVWUUxkTVlxT00vOXAxUEEyRkdodWZLNmR0RndUdVQ3NlFJREFRQUJBb0lCQUJSS2FGWElvL2VPU01pSQplZlpNcnZyMzFadmRYcU41SExpYXgwZmJZK2d5enF4VzlwVFVNUDJxZ0kwaExUUzJjM25yZmNZeFUzVTVveXRsCkxHMEgyWlhrc1daWHNhRFVhNGM5dmNpQ2h1dEtSTmZxaDAyb3lEbC9SL0c2Um94WFY4NFcxUXpFaU9sUEtpY3kKT0VUSUhERGN6UDNaZlBtRTRxRDM4TEdiZHlneGYvMGc4Mm1QYmhaM2Q4ak9vdm9vTVYzT2dQRnYzTGVZWkVQWgpGUEhQeDFMdGd0VmdFUUFkR1dBTkdhKzNuMnVjMmhGTm5QemsxNEtRTVdxRHdKSW5XcThFRHVNVUVrNEhmcVJtCm1zQzEzL2xMd1FRK1BwcUtFZVlsYUZrNVlNbmhxWmlzMjVaVkpmTFprMHRHbjZnUjhMS0VNdTZ2WWVub2dTeHoKWndpWnlma0NnWUVBOVRHWGRnRnlwL20vejZ2cHlwd1RUSEpTMFBlekk5cW00YU1IVGJKVk91U1pYWjdRRXdvWQp0a0NqY002VTFmNXduYXN0TFRqUWNSN2srSXNYUVIxVzhBaUUwVTBnekVVTHYvbVNWZ1dJTEdFckFRRi9HN2xRCk5xN0dPU25WaDR5K0RjZU85ektUMS9QZ1oyMWhncVlXb3lScjljTGx5ZDhrVTJ1NWxFUFZ1eThDZ1lFQThkMHAKeW5UcTNtYWswaEpnQlB2VDdJb1RKVnVOcFJaL0pxcFpVN2YwazJXS0MzRGYydnNwN2NXU1NKeEh1Y1M5R1JyWQpVN2tqMEt4cG93Qmt2bnRrcUJUOXZWdG00azhtNWdVQzJGZndwZndDSEpEVW51eTNHcU9LUkQ0ZUhYajJJOXpoCm12aVF4eWpiQnJEem16S3VpMzVIN24xRFNaYTcyeE5oVjJWcEZHY0NnWUVBNVBYUUo2T21lM0RlU29DUUttQ2cKTE15OHhPSG82Rnd2WlpnbEk4cVppQXNibzY2L1FtZzFOMHNZMUNnMEY3Z25WVFFaVlpjdUhkUHBvS1hScXo1SQpocENONWh5TnVmSG56UGF5VFoyUTBWQlRKZmROeUllOWZiS3E2NHBER1BhMktvdmsxclRtRmN4b0NteTdsNUtjCnBPOUgyUkNNSDN3OW9hQ0FoUkRyTG9VQ2dZQjRPcHFGbTYwTk5UVUZnRURlK1ZnVm8yVjFFcGZNMHV3T0Ntd3gKSTZhZWhzRWlncytraVdvRVdrd25jQmh2amc3NkpkQVhmbGNCYWxOd3hjZE9zUVFPVWJENHFqRHdtcXdaZDdBOApYeXF2T0NETWxtbzdQaXlmUDJDQ0grYlVlOGJQZVFObEI5N2dRYnp2REpOc09MdHZlQ3pGcnRyOS84SU9Xd251CmFlamNUUUtCZ1FDS0JQN2dJVEcyRHZFdlcvZ1lnK1dQTEkyMDFGemZXRjg1SWxmcHJMaUNkMUJUcXZkRmFjRFEKWEVpVXJvczVoMEtldHBwTVR1d1NVK2VsSExKVUdiOE94U0hUcEJHclN1d09xTnJYK0VSNWQxWDE0VUJ6NkxuSAowWUhxUW9ETTIwK2tobmpOUDJZaVhhQ3pWaklvVU8yVTRtNFg2WDZWcHRSeUQ3N01MWWEwM0E9PQotLS0tLUVORCBSU0EgUFJJVkFURSBLRVktLS0tLQo=
 
 ---
 # Source: telepresence-oss/templates/trafficManager-configmap.yaml
@@ -43,8 +43,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
 data:
   client.yaml: |
@@ -75,8 +75,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
 rules:
 - apiGroups:
@@ -175,8 +175,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
 roleRef:
   apiGroup: rbac.authorization.k8s.io
@@ -198,8 +198,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
 rules:
 - apiGroups:
@@ -240,8 +240,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
 rules:
 - apiGroups:
@@ -266,8 +266,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
 roleRef:
   apiGroup: rbac.authorization.k8s.io
@@ -289,8 +289,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
 roleRef:
   apiGroup: rbac.authorization.k8s.io
@@ -300,6 +300,29 @@ subjects:
   - kind: ServiceAccount
     name: traffic-manager
     namespace: default
+---
+# Source: telepresence-oss/templates/trafficManagerRbac/x509-auth.yaml
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: traffic-manager-x509-auth-default
+  namespace: kube-system
+  labels:
+    app: traffic-manager
+    app.kubernetes.io/created-by: Helm
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
+    telepresence: manager
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: extension-apiserver-authentication-reader
+subjects:
+- kind: ServiceAccount
+  name: traffic-manager
+  namespace: default
+
 ---
 # Source: telepresence-oss/templates/service.yaml
 apiVersion: v1
@@ -311,8 +334,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
 spec:
   type: ClusterIP
@@ -336,8 +359,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
 spec:
   clusterIP: None
@@ -361,8 +384,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
 spec:
   type: ClusterIP
@@ -386,8 +409,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
 spec:
   replicas: 1
@@ -413,7 +436,7 @@ spec:
             readOnlyRootFilesystem: true
             runAsNonRoot: true
             runAsUser: 1000
-          image: "ghcr.io/telepresenceio/tel2:2.33.3"
+          image: "ghcr.io/telepresenceio/tel2:2.34.1"
           imagePullPolicy: IfNotPresent
           env:
           - name: LOG_LEVEL
@@ -433,7 +456,9 @@ spec:
           - name: CLIENT_CONNECTION_TTL
             value: 24h
           - name: AUTHENTICATION_MODE
-            value: permissive
+            value: enforcing
+          - name: AUTH_X509_PORT
+            value: "8083"
           - name: AUTHORIZATION_REQUIRED_GRANT
             value: any
           - name: LOG_STREAM_CHUNK_SIZE
@@ -484,6 +509,8 @@ spec:
               fieldRef:
                 apiVersion: v1
                 fieldPath: metadata.namespace
+          - name: UNINSTALL_HOOK_SERVICE_ACCOUNT
+            value: traffic-manager-uninstall-hook
           - name: POD_IP
             valueFrom:
               fieldRef:
@@ -501,6 +528,8 @@ spec:
             containerPort: 8081
           - name: https
             containerPort: 8443
+          - name: authx509
+            containerPort: 8083
           startupProbe:
             grpc:
               port: 8081
@@ -517,14 +546,14 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
 webhooks:
 - admissionReviewVersions:
   - v1
   clientConfig:
-    caBundle: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURKRENDQWd5Z0F3SUJBZ0lSQUxwWk8zcjNDUkdKT21SS09vNG00NEF3RFFZSktvWklodmNOQVFFTEJRQXcKSERFYU1CZ0dBMVVFQXhNUllXZGxiblF0YVc1cVpXTjBiM0l0WTJFd0hoY05Nall4TVRJeE1qQXhOekF5V2hjTgpNamN4TVRJeE1qQXhOekF5V2pBY01Sb3dHQVlEVlFRREV4RmhaMlZ1ZEMxcGJtcGxZM1J2Y2kxallUQ0NBU0l3CkRRWUpLb1pJaHZjTkFRRUJCUUFEZ2dFUEFEQ0NBUW9DZ2dFQkFMQmwvZ2F4RFYwVVF0TDkrWTJqTWNCTzBLODEKZHEyeTYvSENoOTN5Z3BMcU1XTWJsYkFMOUhEeW8yRGNndmJPWlVEOTg1MGpGbXZXYmZqRUtrcmEwMGZuVlh1RQpTcWxuSWZUMVBUOVJITGErWlQwRzBaS1FjZHZkb0tabG51SCtxVEtjUXVWYzV0Y3dZSWwxcFhRcWo5WmdtR0FDCnVYOStkYXpONk9mWW9KMXI2Z2JtZXUxMzZuS3dKckpISitRMUVURkVxUmIxYTI2NUE2RXprOFZPc0Rmb0l4VjIKSVljdmducjR1RTNLQ21xVzdyUldZMUM3Ym9TUkpvb1B4cDFVVUJsTnlYaUE3QTVNUElSMm96MzhyR0NOV0FMUwpMOTZocmNjclpUcy84VXBzT2puRE9aZWpBdEs5RkcwKzR1aDdNbG9KK2lJRmpWWXFTMnNWWWFNNlZ5a0NBd0VBCkFhTmhNRjh3RGdZRFZSMFBBUUgvQkFRREFnS2tNQjBHQTFVZEpRUVdNQlFHQ0NzR0FRVUZCd01CQmdnckJnRUYKQlFjREFqQVBCZ05WSFJNQkFmOEVCVEFEQVFIL01CMEdBMVVkRGdRV0JCVEpjTGt3Y1FrMEgxK01WTXlSRVlaMQpSMFZMVXpBTkJna3Foa2lHOXcwQkFRc0ZBQU9DQVFFQUZWM2tBSlk0dmo5Q3pjSE5tVUhPTU13L2Y4NlJsZnRuCjNzR1JxaW9kamQ4bDNnQ3R4bkRuZk1PTUlCL3BUdE51ZmpGeHE1UndqeStMcVZVU2x4N2dHdXB4VXJNTGFpQ0MKWGt6Z0Z3VXhGQklqby90R3NJMHh1djRabjlPRU5iNldjUlYrYlpNdHhsbEk1L0FHRzV3VlQwSzUvbmJrTVRvdwpPd2lWRGpsTTBtNDQreVcwd1hjYXQzVlN4eGVpSTU0YXE4SFo3K3I4MU9ZTW5TYk5pUUJYS1RPMXl0TDNsOEZGCmZ1Vk5YUTVNUmNXN3dxdWJEcEROWkN2UHlzOFJTZHptdEduN1BNNU1KWDR2Mk00NitJd3ZXOC9DT0FmK2lmZk0KSUk3VVRub1Z0VjQ3Y1J4TCtnbGVITkY2cjlTY2dMM0RlMldUVStZbjBIcy9hV2l1eGo5OStRPT0KLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQo=
+    caBundle: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURKRENDQWd5Z0F3SUJBZ0lSQUs0aFUrRjJpdnIyR2hwWjNqY3A3amt3RFFZSktvWklodmNOQVFFTEJRQXcKSERFYU1CZ0dBMVVFQXhNUllXZGxiblF0YVc1cVpXTjBiM0l0WTJFd0hoY05Nall4TWpFMk1qQXdNRFV6V2hjTgpNamN4TWpFMk1qQXdNRFV6V2pBY01Sb3dHQVlEVlFRREV4RmhaMlZ1ZEMxcGJtcGxZM1J2Y2kxallUQ0NBU0l3CkRRWUpLb1pJaHZjTkFRRUJCUUFEZ2dFUEFEQ0NBUW9DZ2dFQkFLN3BlbXB3KzcxdjhhV21lNUU1TGJjdTJOQWUKdFJmekxVaHhpL0N0aHFuMzBMdkRvbm9lc0sxdjVCdXZWdzB4MUp2ZUtwdjd5dXVxR2h4ZHFUdUhuOGYvaFgxOApkZ3FYbkRrM0Q1S3BlQndKbWxDQkVOV3ZoZFN0d0FKb2JmOER0QVNRTlA0UEQ3SVU1ejJ2QTF3OU1xY1huZDREClB1UGlBQWlJaDcyc1lWcm9VSiszc2JLdWRZOFp1dFZELzZmZzd3YjZJZzl4OFd2NEYzVmhsZlJBaTNkOURuUWgKaU1TcXl5S3FIQjBQdDhOckpNWFdDT1EyQUhIQ0t4dDY4NWx5dDJkajVjL0VaQlBUY0g0QW9oNEcxSjBmSzY4YQpBUDJrQXVycXdBb2Z3NWwrd1lCd2w4S1J0Zk9mZitFZWxPMCtZRS92QmxwNlNBeThMYzhmYXErT09wa0NBd0VBCkFhTmhNRjh3RGdZRFZSMFBBUUgvQkFRREFnS2tNQjBHQTFVZEpRUVdNQlFHQ0NzR0FRVUZCd01CQmdnckJnRUYKQlFjREFqQVBCZ05WSFJNQkFmOEVCVEFEQVFIL01CMEdBMVVkRGdRV0JCUnFHaTdmeUtBT1c2VGpVazlUUlg4YQpYRnY2TFRBTkJna3Foa2lHOXcwQkFRc0ZBQU9DQVFFQUl6aHdmUnVDN0NQNTJPQXN2RVlnL0FaRmpldjFHbGc2CjBKNUJib0JPOHBscXlKbWJ2b3ZJNC9rMlFROFliK0FDYjQvdTNOeExoTFhBMzF3VktNT3grTTFueThPTW0wQlEKQ0VUYlZJRDZvUk9qVVc2N3c3bEJ5NldxdmZ6TjFtdVVLYzlXOFVpTHNNZVNVRXNORFlwZlQwdnJMbDhic3VtbQpZWlA5dGVIWXhaUm9KanQ5QXRibmozT1hoekV1QWFqZmhpbXFDbXp1cEtjYkhJSHArbnpPaWh4cW9vUU5zdlVHCnZ4Zlg3aW9ZWVFYWEhoTzBOeXhOZVpySFFSY2V1R0J2YURMamlRSGpRU0plTmtMVnd3cTl2TkVFUHZJS3RBNTcKMlZBaDQzSG5jWTdRTzFIUnJwMmhXRUFGeDhpV295d2MzVVlKT1M4TmE1NC83VzI3K3FQYWlnPT0KLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQo=
     service:
       name: agent-injector
       namespace: default
@@ -554,6 +583,25 @@ webhooks:
       - kube-system
       - kube-node-lease
 ---
+# Source: telepresence-oss/templates/pre-delete-hook.yaml
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: traffic-manager-uninstall-hook
+  namespace: default
+  labels:
+    app: traffic-manager
+    app.kubernetes.io/created-by: Helm
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
+    telepresence: manager
+  annotations:
+    "helm.sh/hook": pre-delete
+    "helm.sh/hook-weight": "-10"
+    "helm.sh/hook-delete-policy": before-hook-creation,hook-succeeded
+
+---
 # Source: telepresence-oss/templates/pre-upgrade-hook.yaml
 apiVersion: v1
 kind: ServiceAccount
@@ -564,8 +612,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
   annotations:
     "helm.sh/hook": pre-upgrade
@@ -583,8 +631,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
   annotations:
     "helm.sh/hook": pre-upgrade
@@ -607,8 +655,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
   annotations:
     "helm.sh/hook": pre-upgrade
@@ -634,8 +682,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
   annotations:
     "helm.sh/hook": test-success
@@ -658,8 +706,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
   annotations:
     "helm.sh/hook": pre-delete
@@ -673,8 +721,9 @@ spec:
       labels:
         app.kubernetes.io/managed-by: "Helm"
         app.kubernetes.io/instance: "telepresence-traffic-manager"
-        helm.sh/chart: "telepresence-oss-2.33.3"
+        helm.sh/chart: "telepresence-oss-2.34.1"
     spec:
+      serviceAccountName: traffic-manager-uninstall-hook
       securityContext:
         null
       restartPolicy: Never
@@ -698,7 +747,7 @@ spec:
             - sh
             - -c
           args:
-            - 'curl --fail --connect-timeout 5 --max-time 60 --request DELETE https://agent-injector.default:8443/uninstall || exit 0'
+            - 'curl --fail --connect-timeout 5 --max-time 60 --header "Authorization: Bearer $(cat /var/run/secrets/kubernetes.io/serviceaccount/token)" --request DELETE https://agent-injector.default:8443/uninstall || exit 0'
       volumes:
         - name: secret-volume
           secret:
@@ -716,8 +765,8 @@ metadata:
     app: traffic-manager
     app.kubernetes.io/created-by: Helm
     app.kubernetes.io/managed-by: Helm
-    app.kubernetes.io/version: 2.33.3
-    helm.sh/chart: telepresence-oss-2.33.3
+    app.kubernetes.io/version: 2.34.1
+    helm.sh/chart: telepresence-oss-2.34.1
     telepresence: manager
   annotations:
     "helm.sh/hook": pre-upgrade
@@ -731,7 +780,7 @@ spec:
       labels:
         app.kubernetes.io/managed-by: "Helm"
         app.kubernetes.io/instance: "telepresence-traffic-manager"
-        helm.sh/chart: "telepresence-oss-2.33.3"
+        helm.sh/chart: "telepresence-oss-2.34.1"
     spec:
       serviceAccountName: traffic-manager-migrate-hook
       securityContext:

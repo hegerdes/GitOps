@@ -5,10 +5,10 @@ kind: ServiceAccount
 metadata:
   name: hcloud-exporter-2
   labels:
-    helm.sh/chart: hcloud-exporter-4.32.3
+    helm.sh/chart: hcloud-exporter-4.35.0
     app.kubernetes.io/name: hcloud-exporter
     app.kubernetes.io/instance: hcloud-exporter-2
-    app.kubernetes.io/version: "3.32.3"
+    app.kubernetes.io/version: "3.35.0"
     app.kubernetes.io/managed-by: Helm
 ---
 # Source: hcloud-exporter/templates/secret.yaml
@@ -17,10 +17,10 @@ kind: Secret
 metadata:
   name: hcloud-exporter-2
   labels:
-    helm.sh/chart: hcloud-exporter-4.32.3
+    helm.sh/chart: hcloud-exporter-4.35.0
     app.kubernetes.io/name: hcloud-exporter
     app.kubernetes.io/instance: hcloud-exporter-2
-    app.kubernetes.io/version: "3.32.3"
+    app.kubernetes.io/version: "3.35.0"
     app.kubernetes.io/managed-by: Helm
 type: Opaque
 data:
@@ -32,10 +32,10 @@ kind: Service
 metadata:
   name: hcloud-exporter-2
   labels:
-    helm.sh/chart: hcloud-exporter-4.32.3
+    helm.sh/chart: hcloud-exporter-4.35.0
     app.kubernetes.io/name: hcloud-exporter
     app.kubernetes.io/instance: hcloud-exporter-2
-    app.kubernetes.io/version: "3.32.3"
+    app.kubernetes.io/version: "3.35.0"
     app.kubernetes.io/managed-by: Helm
 spec:
   type: ClusterIP
@@ -55,13 +55,13 @@ kind: Deployment
 metadata:
   name: hcloud-exporter-2
   labels:
-    helm.sh/chart: hcloud-exporter-4.32.3
+    helm.sh/chart: hcloud-exporter-4.35.0
     app.kubernetes.io/name: hcloud-exporter
     app.kubernetes.io/instance: hcloud-exporter-2
-    app.kubernetes.io/version: "3.32.3"
+    app.kubernetes.io/version: "3.35.0"
     app.kubernetes.io/managed-by: Helm
   annotations:
-    checksum/secret: 4dc1f8c9c454bcba331a0ec6a231c2ccb87df82a63770dba538b8c38fb866cdb
+    checksum/secret: b3778ab66ab3e4f70ea66abc5205f385a640736775c0317f66b2da1812db5508
 spec:
   replicas: 1
   selector:
@@ -73,18 +73,18 @@ spec:
   template:
     metadata:
       labels:
-        helm.sh/chart: hcloud-exporter-4.32.3
+        helm.sh/chart: hcloud-exporter-4.35.0
         app.kubernetes.io/name: hcloud-exporter
         app.kubernetes.io/instance: hcloud-exporter-2
-        app.kubernetes.io/version: "3.32.3"
+        app.kubernetes.io/version: "3.35.0"
         app.kubernetes.io/managed-by: Helm
       annotations:
-        checksum/secret: 4dc1f8c9c454bcba331a0ec6a231c2ccb87df82a63770dba538b8c38fb866cdb
+        checksum/secret: b3778ab66ab3e4f70ea66abc5205f385a640736775c0317f66b2da1812db5508
     spec:
       serviceAccountName: hcloud-exporter-2
       containers:
         - name: hcloud-exporter
-          image: "quay.io/promhippie/hcloud-exporter:3.32.3"
+          image: "quay.io/promhippie/hcloud-exporter:3.35.0"
           imagePullPolicy: IfNotPresent
           securityContext:
             allowPrivilegeEscalation: false
@@ -153,10 +153,10 @@ kind: ServiceMonitor
 metadata:
   name: hcloud-exporter-2
   labels:
-    helm.sh/chart: hcloud-exporter-4.32.3
+    helm.sh/chart: hcloud-exporter-4.35.0
     app.kubernetes.io/name: hcloud-exporter
     app.kubernetes.io/instance: hcloud-exporter-2
-    app.kubernetes.io/version: "3.32.3"
+    app.kubernetes.io/version: "3.35.0"
     app.kubernetes.io/managed-by: Helm
 spec:
   endpoints:
@@ -170,10 +170,10 @@ spec:
     - default
   selector:
     matchLabels:
-      helm.sh/chart: hcloud-exporter-4.32.3
+      helm.sh/chart: hcloud-exporter-4.35.0
       app.kubernetes.io/name: hcloud-exporter
       app.kubernetes.io/instance: hcloud-exporter-2
-      app.kubernetes.io/version: "3.32.3"
+      app.kubernetes.io/version: "3.35.0"
       app.kubernetes.io/managed-by: Helm
 ---
 # Source: hcloud-exporter/templates/tests/test-connection.yaml
@@ -182,10 +182,10 @@ kind: Pod
 metadata:
   name: "hcloud-exporter-2-test-connection"
   labels:
-    helm.sh/chart: hcloud-exporter-4.32.3
+    helm.sh/chart: hcloud-exporter-4.35.0
     app.kubernetes.io/name: hcloud-exporter
     app.kubernetes.io/instance: hcloud-exporter-2
-    app.kubernetes.io/version: "3.32.3"
+    app.kubernetes.io/version: "3.35.0"
     app.kubernetes.io/managed-by: Helm
   annotations:
     "helm.sh/hook": test-success

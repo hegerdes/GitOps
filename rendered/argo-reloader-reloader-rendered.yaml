@@ -11,11 +11,11 @@ metadata:
     release: "reloader"
     app.kubernetes.io/name: reloader
     app.kubernetes.io/instance: "reloader"
-    helm.sh/chart: "reloader-2.2.20"
-    chart: "reloader-2.2.20"
+    helm.sh/chart: "reloader-2.2.21"
+    chart: "reloader-2.2.21"
     heritage: "Helm"
     app.kubernetes.io/managed-by: "Helm"
-    app.kubernetes.io/version: "v1.4.24"
+    app.kubernetes.io/version: "v1.4.25"
   name: reloader-reloader
   namespace: default
 
@@ -33,11 +33,11 @@ metadata:
     release: "reloader"
     app.kubernetes.io/name: reloader
     app.kubernetes.io/instance: "reloader"
-    helm.sh/chart: "reloader-2.2.20"
-    chart: "reloader-2.2.20"
+    helm.sh/chart: "reloader-2.2.21"
+    chart: "reloader-2.2.21"
     heritage: "Helm"
     app.kubernetes.io/managed-by: "Helm"
-    app.kubernetes.io/version: "v1.4.24"
+    app.kubernetes.io/version: "v1.4.25"
   name: reloader-reloader-role
 rules:
   - apiGroups:
@@ -82,11 +82,11 @@ metadata:
     release: "reloader"
     app.kubernetes.io/name: reloader
     app.kubernetes.io/instance: "reloader"
-    helm.sh/chart: "reloader-2.2.20"
-    chart: "reloader-2.2.20"
+    helm.sh/chart: "reloader-2.2.21"
+    chart: "reloader-2.2.21"
     heritage: "Helm"
     app.kubernetes.io/managed-by: "Helm"
-    app.kubernetes.io/version: "v1.4.24"
+    app.kubernetes.io/version: "v1.4.25"
   name: reloader-reloader-role-binding
 roleRef:
   apiGroup: rbac.authorization.k8s.io
@@ -110,11 +110,11 @@ metadata:
     release: "reloader"
     app.kubernetes.io/name: reloader
     app.kubernetes.io/instance: "reloader"
-    helm.sh/chart: "reloader-2.2.20"
-    chart: "reloader-2.2.20"
+    helm.sh/chart: "reloader-2.2.21"
+    chart: "reloader-2.2.21"
     heritage: "Helm"
     app.kubernetes.io/managed-by: "Helm"
-    app.kubernetes.io/version: "v1.4.24"
+    app.kubernetes.io/version: "v1.4.25"
   name: reloader-reloader-metadata-role
   namespace: default
 rules:
@@ -142,11 +142,11 @@ metadata:
     release: "reloader"
     app.kubernetes.io/name: reloader
     app.kubernetes.io/instance: "reloader"
-    helm.sh/chart: "reloader-2.2.20"
-    chart: "reloader-2.2.20"
+    helm.sh/chart: "reloader-2.2.21"
+    chart: "reloader-2.2.21"
     heritage: "Helm"
     app.kubernetes.io/managed-by: "Helm"
-    app.kubernetes.io/version: "v1.4.24"
+    app.kubernetes.io/version: "v1.4.25"
   name: reloader-reloader-metadata-role-binding
   namespace: default
 roleRef:
@@ -170,14 +170,14 @@ metadata:
     release: "reloader"
     app.kubernetes.io/name: reloader
     app.kubernetes.io/instance: "reloader"
-    helm.sh/chart: "reloader-2.2.20"
-    chart: "reloader-2.2.20"
+    helm.sh/chart: "reloader-2.2.21"
+    chart: "reloader-2.2.21"
     heritage: "Helm"
     app.kubernetes.io/managed-by: "Helm"
-    app.kubernetes.io/version: "v1.4.24"
+    app.kubernetes.io/version: "v1.4.25"
     group: com.stakater.platform
     provider: stakater
-    version: v1.4.24
+    version: v1.4.25
   name: reloader-reloader
   namespace: default
 spec:
@@ -194,17 +194,17 @@ spec:
         release: "reloader"
         app.kubernetes.io/name: reloader
         app.kubernetes.io/instance: "reloader"
-        helm.sh/chart: "reloader-2.2.20"
-        chart: "reloader-2.2.20"
+        helm.sh/chart: "reloader-2.2.21"
+        chart: "reloader-2.2.21"
         heritage: "Helm"
         app.kubernetes.io/managed-by: "Helm"
-        app.kubernetes.io/version: "v1.4.24"
+        app.kubernetes.io/version: "v1.4.25"
         group: com.stakater.platform
         provider: stakater
-        version: v1.4.24
+        version: v1.4.25
     spec:
       containers:
-      - image: "ghcr.io/stakater/reloader:v1.4.24"
+      - image: "ghcr.io/stakater/reloader:v1.4.25"
         imagePullPolicy: IfNotPresent
         name: reloader-reloader
         env:

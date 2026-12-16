@@ -14,16 +14,16 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 type: Opaque
 data:
   secretKey: "bm90LWEtc2VjdXJlLWtleQ=="
-  secret: "eFF4NDRHS2pBeWNzRGY4TQ=="
-  tls.key: "LS0tLS1CRUdJTiBSU0EgUFJJVkFURSBLRVktLS0tLQpNSUlFb3dJQkFBS0NBUUVBcXZ1K1M0QlZWeEJnR0E0b2xoeEVsazRVNExxaktWTzRGdVRIbjQ3KzU1S2pnK0hoClBJanhJSk9KTGZhd2xMNGtIZ0dVckl3U2JPdTY2RnM3YVlMRHpEK0NCRzk3dVNUUlFUNCs4TU4wb2ZLV0xTc04KVld1aDhlMkRiMlhqV1pnSWYzWWdFcWgyUHVNbE5JSit0OE5XZ2xMQ2pwRDd5RzVYMUM4bWpvNXdTRmJRRmkvRApXRmlSeUVxMzhBZS9TUnNOWGVPVWhzZG12MU4zRFI4MFAvNVZMbXBkQnJhclBCQXdmcUhTWmVqdy9QM0QwaldiCnlOM2lJSW5wOWl3c085UVg1TzVnQVpxOUZQdkg5U3diRSs2N2srWFcrVDhhY0FsN3hXRldFdGJRMjFlcStjd3UKYU9rckd1MVh5TlIzeTJ2enM4VUJiQW13WTVEZVlOb0VSTjBuMFFJREFRQUJBb0lCQUFoQk55SzJBMmk4cGFjRApwL24zUzJobVJLUEUzdk96MHdObjhDdEg0QTZXQ2Nib05OT1RXUERWcnAzRmR5ajNOUTh0ekZ1NE4zdUN0ZmRaCjBEaDcwN0Fjc000K0E1OGdvK21lYzdOei9FR0ZVTExGalZNK2F3Y2ZER1ZvYWQxOWRZdVJ6R0thTjNzNXhDWVEKMXNWUWJQREZ4aGJUOFJQd0g5VmlvVjNvaW9zemNYN2xDbGlZeDRPMGhXRzVKNXV3MmUxc2Fxa0pEdU10cDFCawpielVTRGtjeWc3TzZNS3hmUEhZZUJYNEJXYnhMUVlRcVN3blpZTU5SMGV0ZmFtdjBHNEw3TW1sT0ZLeTZLQ0dYCkxqN04yTXUvTk5zYitJbTdlU1NiTFp2S01LVm5SN0k1QmQ0dUZGRkx5VitUY25VamtzYWhLKzVPSzRKcVpMY3AKVzQ3a0EvRUNnWUVBNFNFcVpvTnV3NzdrWXNGWDZjZVhWNGZxaDRpODhkRzhPVjl0WStxeTMzN1lQZ0NndE0yOApHVmNIem1aZEE5eVhtR2h0T1BIeTZvbUVaTkV1dUpOSmxQcCtTWjArMExodTNoY2w2bElPUkVidmx4b3J4NS9CCnh5WU9uNVkrRFhLYzFRc3NCVUQ1MG9XNDhFSFhEK0sreE1vYm9obmhSMzRYUllaRzBnc2U3bWNDZ1lFQXdtM2IKZ3pabVpjaitDRXhCc0RnQ3hTL0JZTEtud0tRVW5LblV6S2JBQmUybFRoZ09mSWpmMWY1TVg1WWlIZDBBWmx6YQpRRExNVldPdFk3YUZQRjNtSlNJMVpWSGZLVTF2RWJJUWoyeHRteGlJS2EwcStsSmlBdS9pT3ZCNSsyNlBzOVFIClpSZ1VyN0ZhWU1oTWlJeVpIOWpXSnJuZ2FpVEJNU216QkQrYVpRY0NnWUIxV2daeUhYejFpR0lnb0V3bFRxY3oKTjJRbmRqMlhpQTZua1hqQ0pxdExHU0c3WURSbFN3RUw3SFBqUVRTbk9LdkZCRm82M3RRVE1jL1RoYjdtODgvZApXcDNOM2F2S3ZQajl4Kzg1cjhCRUV2MzlNK1V5VDdLQkR2TjhlS0tyKzl5SXFTUXZNT21JdGEvcmZVYVB2MUJWCjRFeDdPU1pYVUFEdGVzc2IzalFuYlFLQmdHcHpqNTQxcUxiTjV4aFArQjh0YTRiZThMZXEyV0lGOUNzYWFTSnIKb2ZNYy9FYlhzUWJLUWhOK0dmNnp5cFlqTEZiZk83ZXVtR1dnSDR6YW4vUS9UUVREeUF4aldSWGFDWmZjc0doMgphMFJobUJ1SmJtQ0R2cG54RVNKSUMrRjMxVUlXTXI1TkF2WjIyZzduVzgvZmV1OE8zNkZ3WDhoOXV6RFpyZVFECmx0cjlBb0dCQU0rdTBLR3U5S1kxRTd6VjJtTUpQSVU2V1Vzc0NZb3AxemVTRjZpMlh4RkZCRUtFQWJSWVR1RmIKNS9lT1lUUlBadlVOUGlnSTMwc2tZbjAwTEV2d2NOL084a1pQWk5tdXB1bGVEcU82MGlsWmU3OEJzS2NoQU1USApINFZPSHlDZTRudzNGM2ZSMHpNVHlnSWZmTXFldEpMUlluTVZsRVZlZVRpL0JSYnJvRWZTCi0tLS0tRU5EIFJTQSBQUklWQVRFIEtFWS0tLS0tCg=="
-  tls.crt: "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURIekNDQWdlZ0F3SUJBZ0lRR2VKRW5QZ0R3YnBCQ09JOWRMMnZaVEFOQmdrcWhraUc5dzBCQVFzRkFEQWEKTVJnd0ZnWURWUVFERXc5b1lYSmliM0l0ZEc5clpXNHRZMkV3SGhjTk1qWXhNVEl4TWpBeE5qVTRXaGNOTWpjeApNVEl4TWpBeE5qVTRXakFhTVJnd0ZnWURWUVFERXc5b1lYSmliM0l0ZEc5clpXNHRZMkV3Z2dFaU1BMEdDU3FHClNJYjNEUUVCQVFVQUE0SUJEd0F3Z2dFS0FvSUJBUUNxKzc1TGdGVlhFR0FZRGlpV0hFU1dUaFRndXFNcFU3Z1cKNU1lZmp2N25rcU9ENGVFOGlQRWdrNGt0OXJDVXZpUWVBWlNzakJKczY3cm9XenRwZ3NQTVA0SUViM3U1Sk5GQgpQajd3dzNTaDhwWXRLdzFWYTZIeDdZTnZaZU5abUFoL2RpQVNxSFkrNHlVMGduNjN3MWFDVXNLT2tQdklibGZVCkx5YU9qbkJJVnRBV0w4TllXSkhJU3Jmd0I3OUpHdzFkNDVTR3gyYS9VM2NOSHpRLy9sVXVhbDBHdHFzOEVEQisKb2RKbDZQRDgvY1BTTlp2STNlSWdpZW4yTEN3NzFCZms3bUFCbXIwVSs4ZjFMQnNUN3J1VDVkYjVQeHB3Q1h2RgpZVllTMXREYlY2cjV6QzVvNlNzYTdWZkkxSGZMYS9PenhRRnNDYkJqa041ZzJnUkUzU2ZSQWdNQkFBR2pZVEJmCk1BNEdBMVVkRHdFQi93UUVBd0lDcERBZEJnTlZIU1VFRmpBVUJnZ3JCZ0VGQlFjREFRWUlLd1lCQlFVSEF3SXcKRHdZRFZSMFRBUUgvQkFVd0F3RUIvekFkQmdOVkhRNEVGZ1FVUDBXVlZJWnFrak9TRzFQSktiQUZUNHovaDZ3dwpEUVlKS29aSWh2Y05BUUVMQlFBRGdnRUJBSjByWThjOW0wclEwTzVOR1JuOE5xZGJiTE9BQnBHVVVaWDB5Nm9FCk1CVGt0dFl5a3JieElJRk04alRLZkx6SXpJdXdVUndkWXAzRXRwZGhhS2Uvb3U4MVNRdE9wMVNwZXRKb3hJUE4KazQxdWcwK3BjMERGRld4dE9BVGZrbzl4SXVwcitHMXJXZjQ4bElXWURGR2MyR1lXbk5nSGhXSkRlOTlvMDZDRQpuR0lVczhQRmFid3FoS3dwQ0NyVkZxSGhsYkt4Nmh3d1BxR0V5VGlsZEJtV2dhWW94djdTZlBIakxBQXBKd2VwCnRrdHpjZ3RhUU1VNGtKdS9sbWhlSllTMmNwaCtRZG40TWljbEFkbElMWmpJUHlVY0VZNDQ1bm5hTEJlUDkwSGgKcG1DQ291RjZab3Y5dHBoY0loT0QyY2lvSEhmS0hvNUV6UFkyQXlXRXpMTjZrNXc9Ci0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K"
+  secret: "R0dCSTNIcGFUMjFhc2piZw=="
+  tls.key: "LS0tLS1CRUdJTiBSU0EgUFJJVkFURSBLRVktLS0tLQpNSUlFb3dJQkFBS0NBUUVBcnQvNklNT2NSbE01WlgwRDRIc2VoeHBuZ1FWa0ZqZ2dReGVja29HZXF2VENKVE0zCkJQOUx3T3BLYlp0dGVmaE5HMi92eGJzb2ZUdTJNOC9NdXpJVyswOFdsZzZhOUMwZWVOWlNFU3dQeUFqWVRwTSsKQ1E1U3NMRmJxWnRWNGQ3SXJCYnVmVm5nSkttSGlLNmxqZHRsMzVmL2pUUXVzVnhYbmZrd2drOTJvaU1hU084NAppNHMraUVic2RzUElWc1UxdEtEUmc3QVJPS2YvS0RNMmJqakpwYTAvNUo0T3daSnJySkJBZGFacHdVWk9zNnliCkVqRGdDYU1VTTJsbmRjOHV6NFplaWRUemQrdmh1UXJlQ0tOR3E4ZGM5NkphRnFRQi9BcnE2NjdmcHhVay9oYUEKQTJlTVpoa0cxcEJpMXZQdW5wSDQ1bmFmRjYxeGdRRDJNL2lHNFFJREFRQUJBb0lCQUMyZk5paWRENlNUS3Jxcwo0am1LdFR5bTZWRFNJTG5oTzUxMVIvNDZ2Yk80OWZ0eGdJMlhzdUlwM1cvNTZCWTFicHhWV0JiY1RHUmJreDJ5ClBTV3JIQzdGQTgzekVuN1lWSVpPMTRzdVZSR3BLUkZhdllqc1NTdGFvZUMrS3lvcGptM0M3OFlaRCs1UW9oREoKQzF6V1c1MzVFQXo5QzU5dXlWYm52ejJIMEpuY295UG1LOTNGekdVTGVTZlJDQzh4dElDZWNrOElmcGhrWXBTQQpNRDZUbVVnU3BrN3NQdlcvNEVXdDFzTURobEVacGFwVFVreXJBeWh4ZEZ1RGE0SzcvdjBwSlZBM2hUbkNVeVV1Cm0zRndGN3dCSmMwSjViV2YwMGo1UTdtK3VWdWlRWHFqTEVOeXRZbTlZdG9IQllEaWJZY0VPalFXVThQbnN0MmQKM1k4Sm1LY0NnWUVBMFo3RStObnJKV1J6Tm5vNVFIYjU5aFNPWkZjMTFzN1UrN3Q1aEJ0UG01UHdZeHM2R2taRwpJOTNxVURqK25BbmxIMmhPb3ZkVGJkR1g5NTQrTWRSeGNwckg2Z2IrSjkyOVc2UlkvOHM0WTdtbE15aEdPVzZWCm5iQlRuZitLRFAzY1VXUk9PbkhUNjg4cmc4ZXlkVWhqUlZnV3BJZWtGRjltci9tb1ZTRmhBU2NDZ1lFQTFaRXQKa1o2Q2krekg2cXdGYzRBSFV4WFQxektQTmZuQWhhNy94aGQ0ZVNRZU9kQUI5MThaVCsvTDhNN2doQ01yb1VpcwpFUEg2Q2lTQ2J4OGVMc05QU2xsd3praVJHc1pwTys5SDltdXBNNHMwSkNtVGo2cGtOOVJBNjk0ZGJMb3hMbUlnCkprUVIwY3lHUzJlb2pJYXV6NEp6dkNoK0hKTkpTRWZRQVlIaUxMY0NnWUFtR285QmtSTk9lOEQ1c1NRQkZOK0IKSE9GNVdlVCtoQ0J4RmZZVHpvY2RCN3BWdVpoSk9HYjlsQlJJdXVPRlo4TVBmMzF6NERONUxmVkszS2YvbE5kKwpkcVpLWXpVRitDZTRwZHBMdlJ3bC9KUU1CWkVtVlhTNjhsZHd6QWZETHM1Q3VWSURDN2Z6RUhpZmZzaHd5MVRJClFTZjBobmVNQUgrQkU0ZkcyY2R4VndLQmdCNGFwc2UrQmp6ZkZaY1l4SFB4ZWhiV0h0Ull4aU1mbjJtNHIwa24KQ2M1WnJ3RUxOeHU5aGYza21XVEtaSTk3dmF5d1o4RER1ekV1MEV3Rm9PV0tsbVN1a3Q0aEVJTXJzSzNJSHVhMwphbFJmck92a0NHN1ozK0tXd3NmOHVUMFlTZEoxOW40dVhpeXFuY3VIUXhUNzd5eEZBVGRtcGRBMVdzRWJqbENJCkZHK2xBb0dCQUt4OGYwb0hjRzVOdU9SMnE0ajNPWmFvZ2VuYkpDMkRaWVB4bHJDajR1OWZWdXdCUVc4RVd4cTUKZFhXN1lxd1BJcmovSjI2NU10WGlUT2ozQ0h2RmZtSzFaZ1daVmt4ayswQi9VNlNGWDZjN3dRZ3dnME52WWxXTwpua0hseFUwajRVQjIvYklwN2R3NCt4T1RJZFdMTFZrRS9DTEsyM0hTTkV3MGFyZzlSa2xBCi0tLS0tRU5EIFJTQSBQUklWQVRFIEtFWS0tLS0tCg=="
+  tls.crt: "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURIekNDQWdlZ0F3SUJBZ0lRUUg1VjRjYjVUcHhmQlZVdmtKMDg1ekFOQmdrcWhraUc5dzBCQVFzRkFEQWEKTVJnd0ZnWURWUVFERXc5b1lYSmliM0l0ZEc5clpXNHRZMkV3SGhjTk1qWXhNakUyTWpBd01UQTBXaGNOTWpjeApNakUyTWpBd01UQTBXakFhTVJnd0ZnWURWUVFERXc5b1lYSmliM0l0ZEc5clpXNHRZMkV3Z2dFaU1BMEdDU3FHClNJYjNEUUVCQVFVQUE0SUJEd0F3Z2dFS0FvSUJBUUN1My9vZ3c1eEdVemxsZlFQZ2V4NkhHbWVCQldRV09DQkQKRjV5U2daNnE5TUlsTXpjRS8wdkE2a3B0bTIxNStFMGJiKy9GdXloOU83WXp6OHk3TWhiN1R4YVdEcHIwTFI1NAoxbElSTEEvSUNOaE9rejRKRGxLd3NWdXBtMVhoM3Npc0Z1NTlXZUFrcVllSXJxV04yMlhmbC8rTk5DNnhYRmVkCitUQ0NUM2FpSXhwSTd6aUxpejZJUnV4Mnc4aFd4VFcwb05HRHNCRTRwLzhvTXpadU9NbWxyVC9rbmc3QmttdXMKa0VCMXBtbkJSazZ6ckpzU01PQUpveFF6YVdkMXp5N1BobDZKMVBOMzYrRzVDdDRJbzBhcngxejNvbG9XcEFIOApDdXJycnQrbkZTVCtGb0FEWjR4bUdRYldrR0xXOCs2ZWtmam1kcDhYclhHQkFQWXorSWJoQWdNQkFBR2pZVEJmCk1BNEdBMVVkRHdFQi93UUVBd0lDcERBZEJnTlZIU1VFRmpBVUJnZ3JCZ0VGQlFjREFRWUlLd1lCQlFVSEF3SXcKRHdZRFZSMFRBUUgvQkFVd0F3RUIvekFkQmdOVkhRNEVGZ1FVNU9hS3YzSU5CWG5nS213VzFJUjNiSlpjY01FdwpEUVlKS29aSWh2Y05BUUVMQlFBRGdnRUJBS3hkZHlLZVVzYTFUS0dQaVFtRFJsaTlsa0JTcVNHYzBVSzlpNUw0CjYzQVJzTmJ3M0ExNDZLQU1OMURaeUd5TCtiWGhOem55WWJ0S1dPeXROMXhqRGNMRVBUK3lBTjJHSXYzOElkS1EKZHQ1Y2MzQnlFb2tYbHBaSVBmQ2IvZytqbTI1MzdhK0V4SCtteWkyNzVwQWJza2JGUGdaUmRuQXgwaDlxeWZ5MAprWjNMRWZ1dzV6Y20zUGJQblNpYldrbzMzNkR0TkFuZTludSt2QUQ3cytEaHhaZUtZdktYcDNubHdNYXNFMjlJCmFPOW5nbERSNXUvK3NnVVZ5SWlrZ2JydWRGYXlwUUZOWHJtR3hSclBXR21DUlZXTm5mMHdPd2ZDM0dEb1V2MkIKVmtiU1hrTG5ua3pZTnJralVRb3dHMXhOdlAyek56UnJ0bmtFMGlwbnc4UU9jRm89Ci0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K"
   POSTGRESQL_PASSWORD: "Y2hhbmdlaXQ="
   REGISTRY_CREDENTIAL_PASSWORD: "aGFyYm9yX3JlZ2lzdHJ5X3Bhc3N3b3Jk"
-  CSRF_KEY: "Y3pxSkd0Q2JKTWRzcTNrZkJFMEZtMzI4eDgxaUhsSXI="
+  CSRF_KEY: "NTk1RXJqQ2NHeEg5SXN6SGNIc1BtaE1tM1k4SENzYjk="
 
 ---
 # Source: harbor/templates/database/database-secret.yaml
@@ -41,7 +41,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 type: Opaque
 data:
   POSTGRES_PASSWORD: "Y2hhbmdlaXQ="
@@ -61,10 +61,10 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 type: Opaque
 data:
-  JOBSERVICE_SECRET: "bUU2MzJuVVN6QlozMWtBeA=="
+  JOBSERVICE_SECRET: "MmhvZVhabmxpOG1uRkxvSw=="
   REGISTRY_CREDENTIAL_PASSWORD: "aGFyYm9yX3JlZ2lzdHJ5X3Bhc3N3b3Jk"
 
 ---
@@ -83,10 +83,10 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 type: Opaque
 data:
-  REGISTRY_HTTP_SECRET: "QWtCbUN4TlhqbE5PT1hkUw=="
+  REGISTRY_HTTP_SECRET: "TXlRSEU4VTVuQ3pNeW1nTw=="
   REGISTRY_REDIS_PASSWORD: ""
 
 ---
@@ -105,10 +105,10 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 type: Opaque
 data:
-  REGISTRY_HTPASSWD: "aGFyYm9yX3JlZ2lzdHJ5X3VzZXI6JDJhJDEwJHNUMEJjbUZFdmRkU0l4R2lMaWg5aC5Nb09DLkpDR2VNY0lUTUNJNXZHR05lQlRwUEJjUGFT"
+  REGISTRY_HTPASSWD: "aGFyYm9yX3JlZ2lzdHJ5X3VzZXI6JDJhJDEwJHVjOWFjVHI1djNEaUg3VjgybjVlWU8zZnF6WGFJR25BaUNDYUVIaHliRWhkSm0vc2ZXS05t"
 
 ---
 # Source: harbor/templates/registry/registryctl-secret.yaml
@@ -126,7 +126,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 type: Opaque
 data:
 
@@ -146,7 +146,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 type: Opaque
 data:
   redisURL: cmVkaXM6Ly9oYXJib3ItMC1yZWRpczo2Mzc5LzU/aWRsZV90aW1lb3V0X3NlY29uZHM9MzA=
@@ -168,7 +168,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 data:
   app.conf: |+
     appname = Harbor
@@ -226,7 +226,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 data:
   CORE_URL: "http://harbor-0-core:80"
   TOKEN_SERVICE_URL: "http://harbor-0-core:80/service/token"
@@ -259,7 +259,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 data:
   config.yml: |+
     #Server listening port
@@ -311,7 +311,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 data:
   nginx.conf: |+
     worker_processes auto;
@@ -364,7 +364,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 data:
   config.yml: |+
     version: 0.1
@@ -439,7 +439,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 data:
 
 ---
@@ -460,7 +460,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
     component: jobservice
     app.kubernetes.io/component: jobservice
 spec:
@@ -488,7 +488,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
     component: registry
     app.kubernetes.io/component: registry
 spec:
@@ -514,7 +514,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 spec:
   ports:
     - name: http-web
@@ -541,7 +541,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 spec:
   ports:
     - port: 5432
@@ -565,7 +565,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 spec:
   ports:
     - name: http-jobservice
@@ -592,7 +592,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 spec:
   ports:
     - port: 80
@@ -618,7 +618,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 spec:
   ports:
     - port: 6379
@@ -642,7 +642,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 spec:
   ports:
     - name: http-registry
@@ -671,7 +671,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
 spec:
   ports:
     - name: http-trivy
@@ -699,7 +699,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
     component: core
     app.kubernetes.io/component: core
 spec:
@@ -721,13 +721,13 @@ spec:
         app.kubernetes.io/name: harbor
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/part-of: harbor
-        app.kubernetes.io/version: "2.15.4"
+        app.kubernetes.io/version: "2.16.0"
         component: core
         app.kubernetes.io/component: core
       annotations:
-        checksum/configmap: af790f907cca8d44e3d4bb3ac9ccad2f15da4d8c1b2ccecbaa3d044277f337ae
-        checksum/secret: 1a58503ed2d6713d387fd4a9d69a0a8409a404fe9d7cd5c7fdba1d722991dd1d
-        checksum/secret-jobservice: d03025a9510cf069ad428d6548d2c7bc25063934aba73930a79c9f6b5d560a3e
+        checksum/configmap: aeaec68bc04bc3dab51a9df3388da9c3f30474d6bdfa8f1a9fb82cd2c147d529
+        checksum/secret: 269a36c445c8589fbbee41e4bb679ad306e0d82d19f3f6ed42417d67961fb721
+        checksum/secret-jobservice: 137b74013bd81fb0e858e632a08de2de3d3e4830db3b3577b618174f5b39b30f
     spec:
       securityContext:
         runAsUser: 10000
@@ -736,7 +736,7 @@ spec:
       terminationGracePeriodSeconds: 120
       containers:
       - name: core
-        image: docker.io/goharbor/harbor-core:v2.15.4
+        image: docker.io/goharbor/harbor-core:v2.16.0
         imagePullPolicy: IfNotPresent
         startupProbe:
           httpGet:
@@ -847,7 +847,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
     component: jobservice
     app.kubernetes.io/component: jobservice
 spec:
@@ -871,14 +871,14 @@ spec:
         app.kubernetes.io/name: harbor
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/part-of: harbor
-        app.kubernetes.io/version: "2.15.4"
+        app.kubernetes.io/version: "2.16.0"
         component: jobservice
         app.kubernetes.io/component: jobservice
       annotations:
-        checksum/configmap: 0a0abd7a7889a3e14105eb8d7a2bb577279b325a5a1c9bfb0b6a8ec77e9df55e
-        checksum/configmap-env: 04a16b44e8204b2cf9faf15aa99b574e4b1ce86db94a3a8240aa95ebc23240af
-        checksum/secret: e94794b3bd5edbd9e7b23c8848b84fb11c5be8564108d038ac889084f6222f65
-        checksum/secret-core: c4e4033ffe416399e99501824880d9fa3a46e0aa2d2e1b0ffce4d3852fb630e2
+        checksum/configmap: 96a19500ce1be6eb9c9f202af7e2ab49481909c1367d73490af9e718b98ddaa3
+        checksum/configmap-env: c464cee6f1a82ffa90819aacaa3dcd3d6d6c63221a617cc434b92e740beb27f1
+        checksum/secret: bcbdc845bff18e9fc56426b71ec601def485c4878300e5d45ebd4432f73a34ac
+        checksum/secret-core: 9926e5f0cc82695f550fabd851fd3078008e979ddbb7bf288b937151e23de00c
     spec:
       securityContext:
         runAsUser: 10000
@@ -887,7 +887,7 @@ spec:
       terminationGracePeriodSeconds: 120
       containers:
       - name: jobservice
-        image: docker.io/goharbor/harbor-jobservice:v2.15.4
+        image: docker.io/goharbor/harbor-jobservice:v2.16.0
         imagePullPolicy: IfNotPresent
         livenessProbe:
           httpGet:
@@ -962,7 +962,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
     component: portal
     app.kubernetes.io/component: portal
 spec:
@@ -984,11 +984,11 @@ spec:
         app.kubernetes.io/name: harbor
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/part-of: harbor
-        app.kubernetes.io/version: "2.15.4"
+        app.kubernetes.io/version: "2.16.0"
         component: portal
         app.kubernetes.io/component: portal
       annotations:
-        checksum/configmap: 29b7506f81442eb13e778b6a8d456155e4859c8a1cad227814810d86f7ed02ae
+        checksum/configmap: 97cdfd5cf1faa1a65460fb4cb55633478dd46707fe1e160f9ebd0ecf2ceb453a
     spec:
       securityContext:
         runAsUser: 10000
@@ -996,7 +996,7 @@ spec:
       automountServiceAccountToken: false
       containers:
       - name: portal
-        image: docker.io/goharbor/harbor-portal:v2.15.4
+        image: docker.io/goharbor/harbor-portal:v2.16.0
         imagePullPolicy: IfNotPresent
         securityContext: 
           allowPrivilegeEscalation: false
@@ -1054,7 +1054,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
     component: registry
     app.kubernetes.io/component: registry
 spec:
@@ -1078,14 +1078,14 @@ spec:
         app.kubernetes.io/name: harbor
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/part-of: harbor
-        app.kubernetes.io/version: "2.15.4"
+        app.kubernetes.io/version: "2.16.0"
         component: registry
         app.kubernetes.io/component: registry
       annotations:
-        checksum/configmap: e0a48abd2231b94175b65e4eb344f9a7a3dd7ba018c55904764167d50a632ff2
-        checksum/secret: 2b467838105c24f5d7e4f8d395b59ee83b23dddbff1a01deec45fa9b87850080
-        checksum/secret-jobservice: 5edcea18f7067c3d530a4dae4f79754496971090bdbd8ce980a34bc61e5d3e6c
-        checksum/secret-core: 50bc43487a958db4078665dbb2b690203f9a7cc8ee4738e3fb7a28914c7c51bd
+        checksum/configmap: 38aa01022db10e362a0510de80d0982f0d6498e12aaa516fe32e8fd0ef98fdfc
+        checksum/secret: 4163da4fb3763ceceb965459118c487fd8f7b460a67090bd599593469fa6a06a
+        checksum/secret-jobservice: 37bb91f029cb81e3e8d1fb05d216c49c7821d83fc57fb4165dea5e4ad9c4c792
+        checksum/secret-core: ac3ee86961e7423e4d8358737ac639d474fb4e8d254e610f6c261f0c53ff3d39
     spec:
       securityContext:
         runAsUser: 10000
@@ -1095,7 +1095,7 @@ spec:
       terminationGracePeriodSeconds: 120
       containers:
       - name: registry
-        image: docker.io/goharbor/registry-photon:v2.15.4
+        image: docker.io/goharbor/registry-photon:v2.16.0
         imagePullPolicy: IfNotPresent
         livenessProbe:
           httpGet:
@@ -1144,7 +1144,7 @@ spec:
           mountPath: /etc/registry/config.yml
           subPath: config.yml
       - name: registryctl
-        image: docker.io/goharbor/harbor-registryctl:v2.15.4
+        image: docker.io/goharbor/harbor-registryctl:v2.16.0
         imagePullPolicy: IfNotPresent
         livenessProbe:
           httpGet:
@@ -1236,7 +1236,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
     component: database
     app.kubernetes.io/component: database
 spec:
@@ -1258,11 +1258,11 @@ spec:
         app.kubernetes.io/name: harbor
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/part-of: harbor
-        app.kubernetes.io/version: "2.15.4"
+        app.kubernetes.io/version: "2.16.0"
         component: database
         app.kubernetes.io/component: database
       annotations:
-        checksum/secret: ead69bd8254283377111191ee0d8b5ef911b56932cc56ef25a988d6e56e1901f
+        checksum/secret: 9c5b43d0143ea24987ff3c8d443ff42aa4089c9fd286c62a20c145be5b41eec8
     spec:
       securityContext:
         runAsUser: 999
@@ -1275,7 +1275,7 @@ spec:
       # use this init container to correct the permission
       # as "fsGroup" applied before the init container running, the container has enough permission to execute the command
       - name: "data-permissions-ensurer"
-        image: docker.io/goharbor/harbor-db:v2.15.4
+        image: docker.io/goharbor/harbor-db:v2.16.0
         imagePullPolicy: IfNotPresent
         securityContext: 
           allowPrivilegeEscalation: false
@@ -1294,7 +1294,7 @@ spec:
             subPath: 
       containers:
       - name: database
-        image: docker.io/goharbor/harbor-db:v2.15.4
+        image: docker.io/goharbor/harbor-db:v2.16.0
         imagePullPolicy: IfNotPresent
         securityContext: 
           allowPrivilegeEscalation: false
@@ -1374,7 +1374,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
     component: redis
     app.kubernetes.io/component: redis
 spec:
@@ -1396,7 +1396,7 @@ spec:
         app.kubernetes.io/name: harbor
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/part-of: harbor
-        app.kubernetes.io/version: "2.15.4"
+        app.kubernetes.io/version: "2.16.0"
         component: redis
         app.kubernetes.io/component: redis
     spec:
@@ -1407,7 +1407,7 @@ spec:
       terminationGracePeriodSeconds: 120
       containers:
       - name: redis
-        image: docker.io/goharbor/valkey-photon:v2.15.4
+        image: docker.io/goharbor/valkey-photon:v2.16.0
         imagePullPolicy: IfNotPresent
         securityContext: 
           allowPrivilegeEscalation: false
@@ -1470,7 +1470,7 @@ metadata:
     app.kubernetes.io/name: harbor
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/part-of: harbor
-    app.kubernetes.io/version: "2.15.4"
+    app.kubernetes.io/version: "2.16.0"
     component: trivy
     app.kubernetes.io/component: trivy
 spec:
@@ -1492,11 +1492,11 @@ spec:
         app.kubernetes.io/name: harbor
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/part-of: harbor
-        app.kubernetes.io/version: "2.15.4"
+        app.kubernetes.io/version: "2.16.0"
         component: trivy
         app.kubernetes.io/component: trivy
       annotations:
-        checksum/secret: 8ed3a9029d0c56a637d7eecb7b909a68bb98df1ebfe6731d019a188c5a481a02
+        checksum/secret: 102365b9a177d3650380379646cc28faff52de2c56f8518a2750b58f87fde281
     spec:
       securityContext:
         runAsUser: 10000
@@ -1504,7 +1504,7 @@ spec:
       automountServiceAccountToken: false
       containers:
         - name: trivy
-          image: docker.io/goharbor/trivy-adapter-photon:v2.15.4
+          image: docker.io/goharbor/trivy-adapter-photon:v2.16.0
           imagePullPolicy: IfNotPresent
           securityContext: 
             allowPrivilegeEscalation: false
@@ -1637,12 +1637,12 @@ metadata:
   namespace: "default"
 spec:
   parentRefs:
-  - group: gateway.networking.k8s.io
-    kind: Gateway
-    name: envoy-gw-default
-    namespace: envoy-gateway
+    - group: gateway.networking.k8s.io
+      kind: Gateway
+      name: envoy-gw-default
+      namespace: envoy-gateway
   hostnames:
-  - harbor.k8s.henrikgerdes.me
+    - harbor.k8s.henrikgerdes.me
   rules:
   - matches:
     - path:

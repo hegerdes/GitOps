@@ -8,7 +8,7 @@ metadata:
   labels:
     app.kubernetes.io/managed-by: "Helm"
     app.kubernetes.io/instance: "coredns"
-    helm.sh/chart: "coredns-1.50.8"
+    helm.sh/chart: "coredns-1.50.10"
     app.kubernetes.io/name: coredns
     k8s-app: kube-dns
 
@@ -22,7 +22,7 @@ metadata:
   labels:
     app.kubernetes.io/managed-by: "Helm"
     app.kubernetes.io/instance: "coredns"
-    helm.sh/chart: "coredns-1.50.8"
+    helm.sh/chart: "coredns-1.50.10"
     app.kubernetes.io/name: coredns
     k8s-app: kube-dns
 data:
@@ -65,7 +65,7 @@ metadata:
   labels:
     app.kubernetes.io/managed-by: "Helm"
     app.kubernetes.io/instance: "coredns"
-    helm.sh/chart: "coredns-1.50.8"
+    helm.sh/chart: "coredns-1.50.10"
     app.kubernetes.io/name: coredns
 rules:
 - apiGroups:
@@ -95,7 +95,7 @@ metadata:
   labels:
     app.kubernetes.io/managed-by: "Helm"
     app.kubernetes.io/instance: "coredns"
-    helm.sh/chart: "coredns-1.50.8"
+    helm.sh/chart: "coredns-1.50.10"
     app.kubernetes.io/name: coredns
 roleRef:
   apiGroup: rbac.authorization.k8s.io
@@ -116,7 +116,7 @@ metadata:
   labels:
     app.kubernetes.io/managed-by: "Helm"
     app.kubernetes.io/instance: "coredns"
-    helm.sh/chart: "coredns-1.50.8"
+    helm.sh/chart: "coredns-1.50.10"
     app.kubernetes.io/name: coredns
     app.kubernetes.io/component: metrics
     k8s-app: kube-dns
@@ -142,7 +142,7 @@ metadata:
   labels:
     app.kubernetes.io/managed-by: "Helm"
     app.kubernetes.io/instance: "coredns"
-    helm.sh/chart: "coredns-1.50.8"
+    helm.sh/chart: "coredns-1.50.10"
     app.kubernetes.io/name: coredns
     k8s-app: kube-dns
 spec:
@@ -163,7 +163,7 @@ metadata:
   labels:
     app.kubernetes.io/managed-by: "Helm"
     app.kubernetes.io/instance: "coredns"
-    helm.sh/chart: "coredns-1.50.8"
+    helm.sh/chart: "coredns-1.50.10"
     app.kubernetes.io/name: coredns
     app.kubernetes.io/version: "1.14.7"
     k8s-app: kube-dns
@@ -186,7 +186,7 @@ spec:
         app.kubernetes.io/instance: "coredns"
         k8s-app: kube-dns
       annotations:
-        checksum/config: cf68caf18a5e2d5088c6ba278fb5b05e058ea0d4852ac2e78e49b289222e5134
+        checksum/config: 2f2caef85f5e6c8825ae0eb2db7d6d61a360e5c7958a8c824ffc47b41a12a28f
     spec:
       terminationGracePeriodSeconds: 30
       serviceAccountName: coredns
@@ -269,7 +269,7 @@ metadata:
   labels:
     app.kubernetes.io/managed-by: "Helm"
     app.kubernetes.io/instance: "coredns"
-    helm.sh/chart: "coredns-1.50.8"
+    helm.sh/chart: "coredns-1.50.10"
     app.kubernetes.io/name: coredns
 spec:
   namespaceSelector:
